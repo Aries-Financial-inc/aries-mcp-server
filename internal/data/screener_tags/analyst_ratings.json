@@ -1,0 +1,590 @@
+[
+    {
+        "tag": "zacks_analyst_rating_buys",
+        "name": "Number of buy recommendations",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_1m_ago",
+        "name": "Number of buy recommendations, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_1w_ago",
+        "name": "Number of buy recommendations, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_1y_ago",
+        "name": "Number of buy recommendations, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_2m_ago",
+        "name": "Number of buy recommendations, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_2y_ago",
+        "name": "Number of buy recommendations, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_3m_ago",
+        "name": "Number of buy recommendations, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_4m_ago",
+        "name": "Number of buy recommendations, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_5m_ago",
+        "name": "Number of buy recommendations, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_buys_6m_ago",
+        "name": "Number of buy recommendations, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_1m_ago",
+        "name": "Zacks report date, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_1w_ago",
+        "name": "Zacks report date, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_1y_ago",
+        "name": "Zacks report date, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_2m_ago",
+        "name": "Zacks report date, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_2y_ago",
+        "name": "Zacks report date, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_3m_ago",
+        "name": "Zacks report date, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_4m_ago",
+        "name": "Number of strong buy recommendations, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_5m_ago",
+        "name": "Zacks report date, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_6m_ago",
+        "name": "Zacks report date, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_date_current",
+        "name": "Zacks report date",
+        "type": "Analyst Rating",
+        "units": "Date"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds",
+        "name": "Number of hold recommendations",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_1m_ago",
+        "name": "Number of hold recommendations, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_1w_ago",
+        "name": "Number of hold recommendations, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_1y_ago",
+        "name": "Number of hold recommendations, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_2m_ago",
+        "name": "Number of hold recommendations, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_2y_ago",
+        "name": "Number of hold recommendations, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_3m_ago",
+        "name": "Number of hold recommendations, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_4m_ago",
+        "name": "Number of hold recommendations, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_5m_ago",
+        "name": "Number of hold recommendations, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_holds_6m_ago",
+        "name": "Number of hold recommendations, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean",
+        "name": "Rating mean",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_1m_ago",
+        "name": "Rating mean, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_1w_ago",
+        "name": "Rating mean, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_1y_ago",
+        "name": "Rating mean, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_2m_ago",
+        "name": "Rating mean, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_2y_ago",
+        "name": "Rating mean, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_3m_ago",
+        "name": "Rating mean, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_4m_ago",
+        "name": "Rating mean, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_5m_ago",
+        "name": "Rating mean, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_6m_ago",
+        "name": "Rating mean, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile",
+        "name": "Rating mean percentile",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_1m_ago",
+        "name": "Rating mean percentile, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_1w_ago",
+        "name": "Rating mean percentile, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_1y_ago",
+        "name": "Rating mean percentile, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_2m_ago",
+        "name": "Rating mean percentile, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_2y_ago",
+        "name": "Rating mean percentile, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_3m_ago",
+        "name": "Rating mean percentile, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_4m_ago",
+        "name": "Rating mean percentile, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_5m_ago",
+        "name": "Rating mean percentile, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_mean_percentile_6m_ago",
+        "name": "Rating mean percentile, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells",
+        "name": "Number of sell recommendations",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_1m_ago",
+        "name": "Number of sell recommendations, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_1w_ago",
+        "name": "Number of sell recommendations, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_1y_ago",
+        "name": "Number of sell recommendations, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_2m_ago",
+        "name": "Number of sell recommendations, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_2y_ago",
+        "name": "Number of sell recommendations, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_3m_ago",
+        "name": "Number of sell recommendations, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_4m_ago",
+        "name": "Number of sell recommendations, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_5m_ago",
+        "name": "Number of sell recommendations, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_sells_6m_ago",
+        "name": "Number of sell recommendations, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys",
+        "name": "Number of strong buy recommendations",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_1m_ago",
+        "name": "Number of strong buy recommendations, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_1w_ago",
+        "name": "Number of strong buy recommendations, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_1y_ago",
+        "name": "Number of strong buy recommendations, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_2m_ago",
+        "name": "Number of strong buy recommendations, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_2y_ago",
+        "name": "Number of strong buy recommendations, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_3m_ago",
+        "name": "Number of strong buy recommendations, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_4m_ago",
+        "name": "Number of strong buy recommendations, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_5m_ago",
+        "name": "Number of strong buy recommendations, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_buys_6m_ago",
+        "name": "Number of strong buy recommendations, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells",
+        "name": "Number of strong sell recommendations",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_1m_ago",
+        "name": "Number of strong sell recommendations, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_1w_ago",
+        "name": "Number of strong sell recommendations, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_1y_ago",
+        "name": "Number of strong sell recommendations, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_2m_ago",
+        "name": "Number of strong sell recommendations, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_2y_ago",
+        "name": "Number of strong sell recommendations, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_3m_ago",
+        "name": "Number of strong sell recommendations, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_4m_ago",
+        "name": "Number of strong sell recommendations, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_5m_ago",
+        "name": "Number of strong sell recommendations, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_strong_sells_6m_ago",
+        "name": "Number of strong sell recommendations, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total",
+        "name": "Total number of ratings",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_1m_ago",
+        "name": "Total number of ratings, 1 month ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_1w_ago",
+        "name": "Total number of ratings, 1 week ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_1y_ago",
+        "name": "Total number of ratings, 1 year ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_2m_ago",
+        "name": "Total number of ratings, 2 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_2y_ago",
+        "name": "Total number of ratings, 2 years ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_3m_ago",
+        "name": "Total number of ratings, 3 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_4m_ago",
+        "name": "Total number of ratings, 4 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_5m_ago",
+        "name": "Total number of ratings, 5 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_analyst_rating_total_6m_ago",
+        "name": "Total number of ratings, 6 months ago",
+        "type": "Analyst Rating Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_cnt",
+        "name": "Target price number of estimates",
+        "type": "Analyst Target Price Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_cnt_rev_down",
+        "name": "Target price number of estimates lowered",
+        "type": "Analyst Target Price Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_cnt_rev_up",
+        "name": "Target price number of estimates raised",
+        "type": "Analyst Target Price Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_high",
+        "name": "Target price high estimate",
+        "type": "Analyst Target Price Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_low",
+        "name": "Target price low estimate",
+        "type": "Analyst Target Price Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_mean",
+        "name": "Target price mean estimate",
+        "type": "Analyst Target Price Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_median",
+        "name": "Target price median estimate",
+        "type": "Analyst Target Price Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "zacks_target_price_std_dev",
+        "name": "Target price standard deviation of estimate",
+        "type": "Analyst Target Price Stat",
+        "units": "Number"
+    }
+]

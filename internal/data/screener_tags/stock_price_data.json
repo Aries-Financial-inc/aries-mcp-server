@@ -1,0 +1,105 @@
+[
+    {
+        "tag": "52_week_high",
+        "name": "52 Week High",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "52_week_low",
+        "name": "52 Week Low",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "adj_close_price",
+        "name": "Adjusted Close Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "adj_high_price",
+        "name": "Adjusted High Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "adj_low_price",
+        "name": "Adjusted Low Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "adj_open_price",
+        "name": "Adjusted Open Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "adj_volume",
+        "name": "Adjusted Volume",
+        "type": "Prices",
+        "units": "Shares"
+    },
+    {
+        "tag": "beta",
+        "name": "Beta",
+        "type": "Betas",
+        "units": "Float",
+        "description": "Beta is a measure of the volatility of a security compared to a market index. Intrinio uses the S&P 500 for comparison. This data tag defaults to a rolling three-year beta calculation. This calculation is updated on a bi-weekly basis and utilizes Intrinio's EOD Stock Prices data."
+    },
+    {
+        "tag": "change",
+        "name": "Change in Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "close_price",
+        "name": "Close Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "high_price",
+        "name": "High Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "last_side",
+        "name": "Last Side",
+        "type": "Prices",
+        "units": "String"
+    },
+    {
+        "tag": "low_price",
+        "name": "Low Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "open_price",
+        "name": "Open Price",
+        "type": "Prices",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "percent_change",
+        "name": "Percent Change in Price",
+        "type": "Prices",
+        "units": "Percentage"
+    },
+    {
+        "tag": "price_date",
+        "name": "Price Date",
+        "type": "Prices",
+        "units": "Date"
+    },
+    {
+        "tag": "volume",
+        "name": "Volume",
+        "type": "Prices",
+        "units": "Shares"
+    }
+]

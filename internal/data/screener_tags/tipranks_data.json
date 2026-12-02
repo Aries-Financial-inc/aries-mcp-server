@@ -1,0 +1,284 @@
+[
+    {
+        "tag": "tipranks_analyst_rating_buys",
+        "name": "Number of analyst buy ratings",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_buys_12w",
+        "name": "Number of analyst buy ratings in the past twelve weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_buys_1w",
+        "name": "Number of analyst buy ratings in the past week",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_buys_4w",
+        "name": "Number of analyst buy ratings in the past four weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_holds",
+        "name": "Number of analyst hold ratings",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_holds_12w",
+        "name": "Number of analyst hold ratings in the past twelve weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_holds_1w",
+        "name": "Number of analyst hold ratings in the past week",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_holds_4w",
+        "name": "Number of analyst hold ratings in the past four weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_sells",
+        "name": "Number of analyst sell ratings",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_sells_12w",
+        "name": "Number of analyst sell ratings in the past twelve weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_sells_1w",
+        "name": "Number of analyst sell ratings in the past week",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_sells_4w",
+        "name": "Number of analyst sell ratings in the past four weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_totals",
+        "name": "Number of total analyst ratings",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_totals_12w",
+        "name": "Number of total analyst ratings in the past twelve weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_totals_1w",
+        "name": "Number of total analyst ratings in the past week",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_analyst_rating_totals_4w",
+        "name": "Number of total analyst ratings in the past four weeks",
+        "type": "Analyst Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_buys",
+        "name": "Number of blogger buy ratings",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_buys_12w",
+        "name": "Number of blogger buy ratings in the past twelve weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_buys_1w",
+        "name": "Number of blogger buy ratings in the past week",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_buys_4w",
+        "name": "Number of blogger buy ratings in the past four weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_holds",
+        "name": "Number of blogger hold ratings",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_holds_12w",
+        "name": "Number of blogger hold ratings in the past twelve weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_holds_1w",
+        "name": "Number of blogger hold ratings in the past week",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_holds_4w",
+        "name": "Number of blogger hold ratings in the past four weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_sells",
+        "name": "Number of blogger sell ratings",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_sells_12w",
+        "name": "Number of blogger sell ratings in the past twelve weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_sells_1w",
+        "name": "Number of blogger sell ratings in the past week",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_sells_4w",
+        "name": "Number of blogger sell ratings in the past four weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_totals",
+        "name": "Number of total blogger ratings",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_totals_12w",
+        "name": "Number of total blogger ratings in the past twelve weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_totals_1w",
+        "name": "Number of total blogger ratings in the past week",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_blogger_rating_totals_4w",
+        "name": "Number of total blogger ratings in the past four weeks",
+        "type": "Blogger Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_bearish_12w",
+        "name": "Number of bearish articles in the past twelve weeks",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_bearish_1w",
+        "name": "Number of bearish articles in the past week",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_bearish_4w",
+        "name": "Number of bearish articles in the past four weeks",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_bullish_12w",
+        "name": "Number of bullish articles in the past twelve weeks",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_bullish_1w",
+        "name": "Number of bullish articles in the past week",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_bullish_4w",
+        "name": "Number of bullish articles in the past four weeks",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_buzz_1w12w",
+        "name": "Buzz rating of news articles in the past four weeks against the past twelve weeks",
+        "type": "Buzz Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_buzz_1w4w",
+        "name": "Buzz rating of news articles in the past week against the past four weeks",
+        "type": "Buzz Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_buzz_4w12w",
+        "name": "Buzz rating of news articles in the past twelve weeks",
+        "type": "Buzz Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_rating_12w",
+        "name": "Sentiment rating of news articles in the past twelve weeks",
+        "type": "Sentiment Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_rating_1w",
+        "name": "Sentiment rating of news articles in the past week",
+        "type": "Sentiment Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_rating_4w",
+        "name": "Sentiment rating of news articles in the past four weeks",
+        "type": "Sentiment Rating",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_totals_12w",
+        "name": "Total number of articles in the past twelve weeks",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_totals_1w",
+        "name": "Total number of articles in the past week",
+        "type": "Article Count",
+        "units": "Number"
+    },
+    {
+        "tag": "tipranks_news_totals_4w",
+        "name": "Total number of articles in the past four weeks",
+        "type": "Article Count",
+        "units": "Number"
+    }
+]

@@ -1,0 +1,309 @@
+/*
+ * Aries client-ID page.
+ *
+ * Tokens are taken from aries-web-library (src/tokens/colors.js,
+ * src/tokens/typography.js, src/tokens/spacing.js). Plain CSS only: the page is
+ * served under a strict CSP with no 'unsafe-inline', so nothing here may be
+ * injected at runtime, and there are no external font or image requests.
+ */
+
+:root {
+  /* brand */
+  --aries-green: #0baa5e; /* chateauGreen 600 */
+  --aries-green-hover: #0d884e; /* chateauGreen 700 */
+  --aries-focus-ring: rgba(11, 170, 94, 0.5);
+
+  /* text */
+  --text-heading: #151c26; /* vulcan 950 */
+  --text-muted: #60636d; /* iron 800 */
+  --text-placeholder: #a6acb4; /* iron 400 */
+  --text-on-brand: #ffffff;
+
+  /* surfaces + borders */
+  --surface: #ffffff;
+  --border-input: rgba(21, 28, 38, 0.2);
+
+  /* error */
+  --error-text: #d20b3b; /* cardinal 700 */
+  --error-bg: #fff5f5;
+  --error-border: #ffe0e1;
+  --error-focus-ring: rgba(210, 11, 59, 0.2);
+
+  /* radii — --radius is the design system base */
+  --radius: 8px;
+  --radius-md: 10px;
+
+  --font-sans: Swiza, "Outfit Variable", system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/*
+ * Swiza is the licensed Aries face, self-hosted by this service at
+ * /static/fonts/swiza/ (server.py serve_static). Absolute src URLs are
+ * required: relative url()s would resolve under /authorize-assets/, which
+ * only serves the two whitelisted bundle files. The shell's CSP allows
+ * `font-src 'self'`.
+ */
+@font-face {
+  font-family: Swiza;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/static/fonts/swiza/roman/swiza-regular-webfont.woff2") format("woff2"),
+    url("/static/fonts/swiza/roman/swiza-regular-webfont.woff") format("woff");
+}
+
+@font-face {
+  font-family: Swiza;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("/static/fonts/swiza/roman/swiza-medium-webfont.woff2") format("woff2"),
+    url("/static/fonts/swiza/roman/swiza-medium-webfont.woff") format("woff");
+}
+
+@font-face {
+  font-family: Swiza;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("/static/fonts/swiza/roman/swiza-bold-webfont.woff2") format("woff2"),
+    url("/static/fonts/swiza/roman/swiza-bold-webfont.woff") format("woff");
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--text-heading);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------------------------------------------------------------- layout */
+
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: var(--aries-green);
+  color: var(--text-on-brand);
+}
+
+.brand__logo {
+  width: 160px;
+  height: auto;
+}
+
+.panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  background: var(--surface);
+}
+
+.panel__column {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ------------------------------------------------------------- typography */
+
+.heading {
+  margin: 0 0 28px;
+  color: var(--text-heading);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-heading);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------------------------------ form */
+
+.input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text-heading);
+  font-family: inherit;
+  font-size: 16px; /* 16px avoids the iOS focus zoom */
+  line-height: 1.5;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input::placeholder {
+  color: var(--text-placeholder);
+}
+
+.input:focus-visible {
+  border-color: var(--aries-green);
+  box-shadow: 0 0 0 3px var(--aries-focus-ring);
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--error-text);
+}
+
+.input[aria-invalid="true"]:focus-visible {
+  box-shadow: 0 0 0 3px var(--error-focus-ring);
+}
+
+.field-error {
+  margin: 8px 0 0;
+  color: var(--error-text);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 20px;
+  padding: 10px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: var(--aries-green);
+  color: var(--text-on-brand);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button:hover {
+  background: var(--aries-green-hover);
+}
+
+.button:focus-visible {
+  box-shadow: 0 0 0 3px var(--aries-focus-ring);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+/* --------------------------------------------------------------- helpers */
+
+.helper {
+  margin: 16px 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.helper a {
+  color: var(--aries-green);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.helper a:hover {
+  text-decoration: underline;
+}
+
+.helper a:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid var(--aries-focus-ring);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------- error banner */
+
+.banner {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding: 12px 14px;
+  border: 1px solid var(--error-border);
+  border-radius: var(--radius);
+  background: var(--error-bg);
+  color: var(--error-text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.banner__icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+}
+
+/* ---------------------------------------------------------------- mobile */
+
+@media (max-width: 767px) {
+  .page {
+    grid-template-columns: 1fr;
+    grid-template-rows: 120px 1fr;
+  }
+
+  .brand {
+    padding: 24px;
+  }
+
+  .brand__logo {
+    width: 140px;
+  }
+
+  .panel {
+    align-items: flex-start;
+    padding: 40px 20px;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .input,
+  .button {
+    transition: none;
+  }
+
+  .button:active {
+    transform: none;
+  }
+}

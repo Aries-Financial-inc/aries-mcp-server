@@ -1,0 +1,52 @@
+{
+  "_comment": "MCP manifest for Finance.dev MCP (Aries MCP Server). The server adds \"tools\" from its registered tools on each request (see mcp_manifest in internal/transport/mcp/server.py).",
+  "_location": "/.well-known/mcp/manifest.json",
+  "_purpose": "Metadata for MCP Registry listing and tool discovery",
+  "version": "1.3.0",
+  "schema_version": "0.2.0",
+  "manifest_version": "0.3",
+  "name": "aries-mcp-server",
+  "display_name": "Finance.dev MCP by Aries",
+  "description": "Finance.dev MCP, also called the Aries MCP Server: the official remote MCP server and finance connector from Aries (Aries Financial Inc.) for the stock market. About 150 tools for real-time quotes, stock and options screening, options chains, fundamentals, SEC filings, earnings call transcripts, analyst ratings, prediction markets, and live or paper trading in Aries brokerage accounts. Works with Claude, ChatGPT, Cursor, Perplexity, and other MCP clients. Sign in with OAuth; no API key.",
+  "alternate_names": ["Aries MCP Server", "Aries MCP", "Finance.dev MCP Server"],
+  "author": "Aries",
+  "homepage": "https://finance.dev",
+  "repository": "",
+  "documentation": "https://finance.dev/mcp-server",
+  "categories": ["finance", "trading", "data", "api"],
+  "tags": ["stocks", "stock-market", "options", "etf", "indices", "portfolio", "brokerage", "market-data", "trading-api", "paper-trading", "financial-analysis", "fundamentals", "earnings", "earnings-transcripts", "sec-filings", "news", "technical-analysis", "stock-screener", "options-screener", "alternative-data", "prediction-markets", "watchlists", "remote-mcp"],
+
+  "remote": {
+    "url": "https://mcp.aries.com/mcp",
+    "transport": "streamable-http",
+    "authentication": "OAuth 2.1 with PKCE and dynamic client registration; no API key"
+  },
+
+  "capabilities": {
+    "real_time_data": true,
+    "historical_data": true,
+    "order_management": true,
+    "portfolio_management": true,
+    "options_trading": true,
+    "market_data": true,
+    "paper_trading": true,
+    "live_trading": true,
+    "watchlist_management": true,
+    "corporate_actions": true,
+    "market_calendar": true,
+    "technical_analysis": true,
+    "fundamental_analysis": true,
+    "news_sentiment": true,
+    "sec_filings": true,
+    "earnings_transcripts": true,
+    "stock_screener": true,
+    "options_screening": true,
+    "alternative_data": true,
+    "prediction_markets": true
+  },
+
+  "requirements": {
+    "account": "Aries brokerage account",
+    "authentication": "OAuth 2.1 (browser sign-in)"
+  }
+}

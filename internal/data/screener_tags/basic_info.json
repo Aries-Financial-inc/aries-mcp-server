@@ -1,0 +1,201 @@
+[
+    {
+        "tag": "business_address",
+        "name": "Business Address",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "business_phone_no",
+        "name": "Business Phone Number",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "ceo",
+        "name": "Chief Executive Officer",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "cik",
+        "name": "SEC Central Index Key",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "company_url",
+        "name": "Company Website",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "country",
+        "name": "Country",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "employees",
+        "name": "Employees",
+        "type": "Info",
+        "units": "Integer"
+    },
+    {
+        "tag": "exchange_status",
+        "name": "Exchange Financial Status",
+        "type": "Security",
+        "units": "Boolean"
+    },
+    {
+        "tag": "five_yr_ave_dividend_yield",
+        "name": "Five Year Average Dividend Yield",
+        "type": "Info",
+        "units": "Percentage"
+    },
+    {
+        "tag": "inc_country",
+        "name": "Incorporated Country",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "inc_state",
+        "name": "Incorporated State",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "industry_category",
+        "name": "Industry Category",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "industry_group",
+        "name": "Industry Group",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "legal_name",
+        "name": "Company Legal Name",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "listing_exchange",
+        "name": "Listing Exchange",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "long_description",
+        "name": "Long Description",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "mailing_address",
+        "name": "Mailing Address",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "market_category",
+        "name": "Market Category",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "name",
+        "name": "Company Name",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "public_float",
+        "name": "Public Float",
+        "type": "Info",
+        "units": "USD",
+        "description": "The aggregate market value of the voting and non-voting common equity held by non-affiliates computed by reference to the price at which the common equity was last sold, or the average bid and asked price of such common equity, as of the last business day of the registrant's most recently completed second fiscal quarter sourced from the 10-K."
+    },
+    {
+        "tag": "sector",
+        "name": "Sector",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "security_class",
+        "name": "Security Class",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "security_code",
+        "name": "Security Code",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "security_name",
+        "name": "Security Name",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "security_round_lot_size",
+        "name": "Security Round Lot Size",
+        "type": "Security",
+        "units": "Shares"
+    },
+    {
+        "tag": "security_ticker",
+        "name": "Security Ticker Symbol",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "security_type",
+        "name": "Security Type",
+        "type": "Security",
+        "units": "String"
+    },
+    {
+        "tag": "sic",
+        "name": "Standard Industrial Classification Code",
+        "type": "Info",
+        "units": "Integer"
+    },
+    {
+        "tag": "state",
+        "name": "State",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "stock_exchange",
+        "name": "Stock Exchange",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "template",
+        "name": "Template",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "ticker",
+        "name": "Ticker Symbol",
+        "type": "Info",
+        "units": "String"
+    },
+    {
+        "tag": "trailing_dividend_yield",
+        "name": "Trailing Dividend Yield",
+        "type": "Info",
+        "units": "Percentage"
+    }
+]

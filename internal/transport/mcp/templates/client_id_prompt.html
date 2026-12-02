@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico" />
+  <title>Connect to Aries MCP</title>
+  <style>
+    /* Swiza font family - served from /static/fonts */
+    @font-face {
+      font-family: 'Swiza';
+      src: url('/static/fonts/swiza/roman/swiza-regular-webfont.woff2') format('woff2'),
+        url('/static/fonts/swiza/roman/swiza-regular-webfont.woff') format('woff');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Swiza';
+      src: url('/static/fonts/swiza/roman/swiza-medium-webfont.woff2') format('woff2'),
+        url('/static/fonts/swiza/roman/swiza-medium-webfont.woff') format('woff');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Swiza';
+      src: url('/static/fonts/swiza/roman/swiza-semibold-webfont.woff2') format('woff2'),
+        url('/static/fonts/swiza/roman/swiza-semibold-webfont.woff') format('woff');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Swiza';
+      src: url('/static/fonts/swiza/roman/swiza-bold-webfont.woff2') format('woff2'),
+        url('/static/fonts/swiza/roman/swiza-bold-webfont.woff') format('woff');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    body {
+      font-family: 'Swiza', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+
+    .layout {
+      display: flex;
+      height: 100vh;
+      width: 100vw;
+    }
+
+    /* Left Panel - Green branding area with banner */
+    .left-panel {
+      display: none;
+      width: 50%;
+      height: 100%;
+      background: rgba(13, 136, 78, 1);
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    @media (min-width: 1280px) {
+        .left-panel {
+          display: flex;
+        }
+    }
+
+    .banner-wrapper {
+      position: relative;
+      /* width: 100%; */
+      width: 1049px;
+      height: 1049px;
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .banner-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 10;
+    }
+
+    .banner-overlay {
+      position: absolute;
+      z-index: 20;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo {
+      position: absolute;
+      top: 28%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo svg {
+      height: 32px;
+      width: auto;
+    }
+
+    .logo-text {
+      font-size: 28px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.5px;
+    }
+
+    .branding-text {
+      position: absolute;
+      bottom: 20%;
+      width: 450px;
+      text-align: center;
+      display: block;
+    }
+
+    .branding-title {
+      font-size: 25px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .branding-subtitle {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 1);
+      line-height: 24px;
+    }
+
+    /* Right Panel - Form area */
+    .right-panel {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: auto;
+      background: #ffffff;
+    }
+
+    @media (min-width: 1280px) {
+      .right-panel {
+        width: 50%;
+      }
+    }
+
+    /* Mobile logo */
+    .mobile-logo {
+      display: flex;
+      flex-direction: column;
+      padding: 24px 0;
+      justify-content: center;
+      align-items: center;
+    }
+
+    @media (min-width: 1280px) {
+      .mobile-logo {
+        display: none;
+      }
+    }
+
+    .mobile-logo svg {
+      height: 28px;
+      width: auto;
+      color: #1a7d4b;
+    }
+
+    .form-container {
+      width: 100%;
+      max-width: 410px;
+      padding: 48px 24px;
+      margin: auto;
+    }
+
+    .form-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding: 16px 0 40px;
+      width: 100%;
+    }
+
+    @media (min-width: 1280px) {
+      .form-content {
+        padding: 0;
+      }
+    }
+
+    h1 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #1a1a1a;
+      line-height: 1.3;
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* DaisyUI-style form-control */
+    .form-control {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 8px;
+    }
+
+    .label-text {
+      font-size: 15px;
+      font-weight: 500;
+      color: #1a1a1a;
+    }
+
+    /* DaisyUI-style input input-bordered */
+    .input {
+      width: 100%;
+      height: 48px;
+      padding: 0 16px;
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      color: #1a1a1a;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 400;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .input::placeholder {
+      color: #9ca3af;
+    }
+
+    .input:focus {
+      border-color: #1a7d4b;
+      box-shadow: none;
+    }
+
+    /* DaisyUI-style btn btn-primary (large size) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      width: 100%;
+      height: 48px;
+      padding: 16px 32px;
+      background: #22a55b;
+      border: 1px solid #22a55b;
+      border-radius: 10px;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s;
+      min-height: fit-content;
+    }
+
+    .btn:hover {
+      background: #1e9550;
+      border-color: #1e9550;
+    }
+
+    .btn:active {
+      background: #1a8545;
+      border-color: #1a8545;
+    }
+
+    .btn:focus {
+      outline: none;
+    }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: #e5e7eb;
+    }
+
+    .help-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .help-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-size: 14px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .help-link:hover {
+      border-color: #1a7d4b;
+      background: #f0fdf6;
+    }
+
+    .help-link .icon {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background: #f0fdf6;
+      color: #1a7d4b;
+    }
+
+    .help-link .icon svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .help-link .text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .help-link .text strong {
+      font-weight: 600;
+      font-size: 14px;
+      color: #1a7d4b;
+    }
+
+    .help-link .text span {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .help-link .arrow {
+      margin-left: auto;
+      color: #1a7d4b;
+    }
+
+    .help-link .arrow svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* Server-injected error banner */
+    .server-error {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #dc2626;
+      line-height: 1.5;
+    }
+
+    /* Validation */
+    .error-message {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #dc2626;
+      margin-top: 2px;
+    }
+
+    .error-message.visible {
+      display: flex;
+    }
+
+    .error-message svg {
+      flex-shrink: 0;
+      width: 14px;
+      height: 14px;
+    }
+
+    .input.input-error {
+      border-color: #dc2626;
+    }
+
+    .input.input-error:focus {
+      border-color: #dc2626;
+    }
+
+    .btn:disabled {
+      opacity: 0.8;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    @keyframes _aries_spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .btn-spinner {
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: _aries_spin 0.65s linear infinite;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="layout">
+    <!-- Left Panel - Branding with banner (hidden on mobile) -->
+    <div class="left-panel">
+      <div class="banner-wrapper">
+        <!-- <img src="/static/images/stock_banner.png" alt="Aries MCP" class="banner-image" /> -->
+        <div class="banner-overlay">
+          <div class="logo" style="height: 2rem;width: 140px; position: static;">
+            <svg width="375" height="72" viewBox="0 0 375 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M84.4208 71.0514C63.1017 75.1966 49.5742 64.8891 45.0244 56.9011C39.1747 47.1858 41.9712 37.4642 49.9617 33.7656C55.5556 31.1764 61.9214 30.2481 68.9564 29.5446C61.9214 31.6551 57.7964 35.0869 56.01 42.6524C53.4101 53.6629 70.3094 63.378 82.6589 56.9011C95.0084 50.4242 99.5582 33.5846 87.2087 23.8697C77.3966 16.151 59.0946 15.4744 43.6605 23.8697C33.2609 29.267 16.7006 39.2535 16.1807 50.6525C15.6607 62.0515 32.6109 70.2862 42.3605 69.8545C26.9778 73.0929 0 66.6742 0 48.5392C0 22.632 46.2604 -7.86675 82.6589 1.84856C112.535 9.82284 114.074 34.4482 111.908 45.8905C110.608 54.3103 105.74 66.9063 84.4208 71.0514Z"
+                fill="rgba(255, 255, 255, 1)" />
+              <path
+                d="M123.829 63.825L143.881 10.7409H158.975L178.805 63.825H163.414L148.69 18.7184H154.017L138.923 63.825H123.829ZM136.852 54.8783V43.2475H166.3V54.8783H136.852Z"
+                fill="rgba(255, 255, 255, 1)" />
+              <path
+                d="M203.504 42.651V32.3622H212.457C214.48 32.3622 216.009 31.8652 217.045 30.8711C218.13 29.877 218.673 28.5599 218.673 26.9196C218.673 25.2794 218.13 23.9622 217.045 22.9681C216.009 21.974 214.48 21.477 212.457 21.477H203.504V10.7409H214.825C218.475 10.7409 221.682 11.4119 224.444 12.7539C227.206 14.0959 229.377 15.9598 230.955 18.3456C232.534 20.7314 233.323 23.5149 233.323 26.6959C233.323 29.877 232.509 32.6605 230.881 35.0463C229.303 37.4321 227.083 39.296 224.222 40.638C221.361 41.98 217.982 42.651 214.085 42.651H203.504ZM191.518 63.825V10.7409H206.316V63.825H191.518ZM219.931 63.825L205.576 41.1599L218.895 38.2522L236.727 63.825H219.931Z"
+                fill="rgba(255, 255, 255, 1)" />
+              <path d="M249.488 63.825V10.7409H264.286V63.825H249.488Z" fill="rgba(255, 255, 255, 1)" />
+              <path
+                d="M280.792 63.825V10.7409H295.59V63.825H280.792ZM292.779 63.825V51.4487H321.043V63.825H292.779ZM292.779 42.8001V30.722H318.306V42.8001H292.779ZM292.779 23.1172V10.7409H320.599V23.1172H292.779Z"
+                fill="rgba(255, 255, 255, 1)" />
+              <path
+                d="M352.302 64.7197C347.813 64.7197 343.892 64.0736 340.538 62.7812C337.233 61.4392 334.174 59.3268 331.363 56.444L340.612 47.1244C342.535 48.9635 344.558 50.38 346.679 51.3741C348.8 52.3185 351.069 52.7907 353.486 52.7907C355.508 52.7907 357.038 52.4925 358.073 51.896C359.109 51.2499 359.627 50.38 359.627 49.2865C359.627 48.193 359.183 47.2984 358.295 46.6025C357.408 45.8569 356.224 45.2108 354.744 44.664C353.313 44.0676 351.71 43.4711 349.934 42.8747C348.208 42.2782 346.481 41.5575 344.755 40.7125C343.029 39.8676 341.425 38.8486 339.946 37.6557C338.515 36.4131 337.356 34.8971 336.468 33.1078C335.58 31.2687 335.136 29.032 335.136 26.3977C335.136 22.9681 335.95 20.0107 337.578 17.5255C339.206 15.0403 341.499 13.1515 344.459 11.8592C347.419 10.5172 350.896 9.84619 354.892 9.84619C358.838 9.84619 362.488 10.4923 365.843 11.7847C369.246 13.0273 372.058 14.8166 374.277 17.1527L364.955 26.4723C363.327 24.8817 361.699 23.7137 360.071 22.9681C358.443 22.1729 356.668 21.7752 354.744 21.7752C353.215 21.7752 351.981 22.0237 351.044 22.5208C350.156 23.0178 349.712 23.7634 349.712 24.7575C349.712 25.8013 350.156 26.6711 351.044 27.367C351.932 28.0131 353.091 28.6096 354.522 29.1563C356.002 29.7031 357.605 30.2747 359.331 30.8711C361.107 31.4676 362.858 32.1883 364.585 33.0332C366.311 33.8285 367.89 34.8723 369.32 36.1646C370.8 37.4072 371.984 38.9729 372.872 40.8617C373.76 42.7504 374.204 45.0368 374.204 47.7209C374.204 53.1386 372.28 57.3386 368.432 60.3209C364.634 63.2534 359.257 64.7197 352.302 64.7197Z"
+                fill="rgba(255, 255, 255, 1)" />
+            </svg>
+          </div>
+          <!-- <div class="branding-text">
+            <h3 class="branding-title">Get free stock</h3>
+            <p class="branding-subtitle">
+              Open an account and receive free stock. Invite friends to unlock up to $300 in stock, including shares of
+              Apple, Tesla,
+              or Intel.
+            </p>
+          </div> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Panel - Form -->
+    <div class="right-panel">
+      <div class="form-container">
+        <!-- Mobile Logo -->
+        <div class="mobile-logo">
+          <svg width="375" height="72" viewBox="0 0 375 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M84.4208 71.0514C63.1017 75.1966 49.5742 64.8891 45.0244 56.9011C39.1747 47.1858 41.9712 37.4642 49.9617 33.7656C55.5556 31.1764 61.9214 30.2481 68.9564 29.5446C61.9214 31.6551 57.7964 35.0869 56.01 42.6524C53.4101 53.6629 70.3094 63.378 82.6589 56.9011C95.0084 50.4242 99.5582 33.5846 87.2087 23.8697C77.3966 16.151 59.0946 15.4744 43.6605 23.8697C33.2609 29.267 16.7006 39.2535 16.1807 50.6525C15.6607 62.0515 32.6109 70.2862 42.3605 69.8545C26.9778 73.0929 0 66.6742 0 48.5392C0 22.632 46.2604 -7.86675 82.6589 1.84856C112.535 9.82284 114.074 34.4482 111.908 45.8905C110.608 54.3103 105.74 66.9063 84.4208 71.0514Z"
+              fill="#0baa5e" />
+            <path
+              d="M123.829 63.825L143.881 10.7409H158.975L178.805 63.825H163.414L148.69 18.7184H154.017L138.923 63.825H123.829ZM136.852 54.8783V43.2475H166.3V54.8783H136.852Z"
+              fill="#0baa5e" />
+            <path
+              d="M203.504 42.651V32.3622H212.457C214.48 32.3622 216.009 31.8652 217.045 30.8711C218.13 29.877 218.673 28.5599 218.673 26.9196C218.673 25.2794 218.13 23.9622 217.045 22.9681C216.009 21.974 214.48 21.477 212.457 21.477H203.504V10.7409H214.825C218.475 10.7409 221.682 11.4119 224.444 12.7539C227.206 14.0959 229.377 15.9598 230.955 18.3456C232.534 20.7314 233.323 23.5149 233.323 26.6959C233.323 29.877 232.509 32.6605 230.881 35.0463C229.303 37.4321 227.083 39.296 224.222 40.638C221.361 41.98 217.982 42.651 214.085 42.651H203.504ZM191.518 63.825V10.7409H206.316V63.825H191.518ZM219.931 63.825L205.576 41.1599L218.895 38.2522L236.727 63.825H219.931Z"
+              fill="#0baa5e" />
+            <path d="M249.488 63.825V10.7409H264.286V63.825H249.488Z" fill="#0baa5e" />
+            <path
+              d="M280.792 63.825V10.7409H295.59V63.825H280.792ZM292.779 63.825V51.4487H321.043V63.825H292.779ZM292.779 42.8001V30.722H318.306V42.8001H292.779ZM292.779 23.1172V10.7409H320.599V23.1172H292.779Z"
+              fill="#0baa5e" />
+            <path
+              d="M352.302 64.7197C347.813 64.7197 343.892 64.0736 340.538 62.7812C337.233 61.4392 334.174 59.3268 331.363 56.444L340.612 47.1244C342.535 48.9635 344.558 50.38 346.679 51.3741C348.8 52.3185 351.069 52.7907 353.486 52.7907C355.508 52.7907 357.038 52.4925 358.073 51.896C359.109 51.2499 359.627 50.38 359.627 49.2865C359.627 48.193 359.183 47.2984 358.295 46.6025C357.408 45.8569 356.224 45.2108 354.744 44.664C353.313 44.0676 351.71 43.4711 349.934 42.8747C348.208 42.2782 346.481 41.5575 344.755 40.7125C343.029 39.8676 341.425 38.8486 339.946 37.6557C338.515 36.4131 337.356 34.8971 336.468 33.1078C335.58 31.2687 335.136 29.032 335.136 26.3977C335.136 22.9681 335.95 20.0107 337.578 17.5255C339.206 15.0403 341.499 13.1515 344.459 11.8592C347.419 10.5172 350.896 9.84619 354.892 9.84619C358.838 9.84619 362.488 10.4923 365.843 11.7847C369.246 13.0273 372.058 14.8166 374.277 17.1527L364.955 26.4723C363.327 24.8817 361.699 23.7137 360.071 22.9681C358.443 22.1729 356.668 21.7752 354.744 21.7752C353.215 21.7752 351.981 22.0237 351.044 22.5208C350.156 23.0178 349.712 23.7634 349.712 24.7575C349.712 25.8013 350.156 26.6711 351.044 27.367C351.932 28.0131 353.091 28.6096 354.522 29.1563C356.002 29.7031 357.605 30.2747 359.331 30.8711C361.107 31.4676 362.858 32.1883 364.585 33.0332C366.311 33.8285 367.89 34.8723 369.32 36.1646C370.8 37.4072 371.984 38.9729 372.872 40.8617C373.76 42.7504 374.204 45.0368 374.204 47.7209C374.204 53.1386 372.28 57.3386 368.432 60.3209C364.634 63.2534 359.257 64.7197 352.302 64.7197Z"
+              fill="#0baa5e" />
+          </svg>
+        </div>
+
+        <div class="form-content">
+          {server_error}
+          <h5 style="font-weight: 600; font-size: 25px;">Enter your Aries Client ID</h5>
+
+          <form method="GET" action="/authorize" id="_aries_form" novalidate>
+            {hidden_inputs}
+            <div class="input-group">
+              <label class="form-control">
+                <span class="label-text">Client ID</span>
+                <input id="_aries_cid" name="_aries_cid" type="text" class="input" placeholder="Enter your client ID"
+                  autocomplete="off" spellcheck="false" maxlength="256" autofocus />
+                <span class="error-message" id="_aries_cid_error" aria-live="polite">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0zm-8-5a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-1.5 0v-4.5A.75.75 0 0 1 10 5zm0 10a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" clip-rule="evenodd" />
+                  </svg>
+                  <span id="_aries_cid_error_text"></span>
+                </span>
+              </label>
+              <button type="submit" class="btn" id="_aries_submit">Continue</button>
+            </div>
+          </form>
+
+          <div class="divider"></div>
+
+          <div class="help-links">
+            <a class="help-link" href="{client_center_url}" target="_blank" rel="noopener">
+              <div class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M15.75 5.25a3 3 0 0 1 3 3m3 0a6 6 0 0 1-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H8.25v2.25H6v2.25H2.25v-2.818c0-.597.237-1.17.659-1.591l6.499-6.499c.404-.404.527-1 .43-1.563A6 6 0 1 1 21.75 8.25Z" />
+                </svg>
+              </div>
+              <div class="text">
+                <strong>Generate a Client ID</strong>
+                <span>Open Aries Client Center</span>
+              </div>
+              <div class="arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </div>
+            </a>
+            <a class="help-link" href="{docs_url}" target="_blank" rel="noopener">
+              <div class="icon">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+                </svg>
+              </div>
+              <div class="text">
+                <strong>Setup guide</strong>
+                <span>MCP authentication docs</span>
+              </div>
+              <div class="arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                  stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                </svg>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script nonce="{script_nonce}">
+    (function () {
+      var form = document.getElementById('_aries_form');
+      var input = document.getElementById('_aries_cid');
+      var errorEl = document.getElementById('_aries_cid_error');
+      var errorText = document.getElementById('_aries_cid_error_text');
+      var submitBtn = document.getElementById('_aries_submit');
+
+      var ALLOWED = /^[a-zA-Z0-9_\-\.]+$/;
+
+      function validate(value) {
+        if (!value || value.trim().length === 0) {
+          return 'Client ID is required.';
+        }
+        if (value.trim().length < 3) {
+          return 'Client ID must be at least 3 characters.';
+        }
+        if (value.length > 256) {
+          return 'Client ID must be at most 256 characters.';
+        }
+        if (!ALLOWED.test(value)) {
+          return 'Only letters, numbers, hyphens (\u2011), underscores (_), and dots (\u00b7) are allowed.';
+        }
+        return null;
+      }
+
+      function showError(msg) {
+        errorText.textContent = msg;
+        errorEl.classList.add('visible');
+        input.classList.add('input-error');
+      }
+
+      function clearError() {
+        errorEl.classList.remove('visible');
+        input.classList.remove('input-error');
+        errorText.textContent = '';
+      }
+
+      input.addEventListener('input', function () {
+        if (input.classList.contains('input-error')) {
+          var err = validate(input.value);
+          if (!err) {
+            clearError();
+          } else {
+            errorText.textContent = err;
+          }
+        }
+      });
+
+      input.addEventListener('blur', function () {
+        var err = validate(input.value);
+        if (err) showError(err);
+      });
+
+      form.addEventListener('submit', function (e) {
+        var err = validate(input.value);
+        if (err) {
+          e.preventDefault();
+          showError(err);
+          input.focus();
+          return;
+        }
+        input.value = input.value.trim();
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="btn-spinner"></span>';
+      });
+    })();
+  </script>
+</body>
+
+</html>

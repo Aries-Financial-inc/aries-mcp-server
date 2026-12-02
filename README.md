@@ -49,7 +49,7 @@ Aries MCP is also known as Finance.dev MCP. [Finance.dev](https://finance.dev) i
 - [Security and Privacy](#security-and-privacy)
 - [FAQ](#faq)
 - [Troubleshooting](#troubleshooting)
-- [For Developers](#for-developers)
+- [Run It Yourself](#run-it-yourself)
 - [Disclosures](#disclosures)
 - [Support](#support)
 
@@ -346,7 +346,7 @@ No. Aries MCP is for using Aries from an AI app, with no code to write. To build
 
 ### Do I need to run this code to use Aries MCP?
 
-No. This repository is the source code of the hosted server. To use Aries MCP, connect your AI app to `https://mcp.aries.com/mcp`.
+No. This repository is the source code of the hosted server. To use Aries MCP, connect your AI app to `https://mcp.aries.com/mcp`. If you want to run it anyway, see [Run It Yourself](#run-it-yourself).
 
 ## Troubleshooting
 
@@ -359,44 +359,104 @@ No. This repository is the source code of the hosted server. To use Aries MCP, c
 | Claude Code doesn't list **aries** in `/mcp` | Restart Claude Code. Run `claude mcp list` to check it was added. |
 | Cursor doesn't open the browser after **Connect** | Cursor shows an **Open the URL** notification instead. Click it. |
 
-## For Developers
+## Run It Yourself
 
-This section is for people working on the server itself. To use Aries MCP, you only need the [3 steps above](#connect-in-3-steps).
+Most people don't need this section. To use Aries MCP, connect your AI app to the hosted server in [3 steps](#connect-in-3-steps). Follow the steps below only if you want to run the code in this repository on your own computer.
 
-The server is written in Python 3.13 with [FastMCP](https://gofastmcp.com) and uses [uv](https://docs.astral.sh/uv/) for dependencies.
+You need a Mac, Windows, or Linux computer and about 10 minutes. You don't need to install Python yourself.
+
+### Step 1: Install uv
+
+[uv](https://docs.astral.sh/uv/) is a free tool that installs Python and the libraries this project needs.
+
+**Mac or Linux.** Open the Terminal app and paste:
 
 ```bash
-# Install dependencies
-uv sync
-
-# Configure (optional)
-cp sample-env .env
-
-# Run the server on port 8001
-uv run python -m app.main
-
-# Run the tests
-uv run pytest
-
-# Lint
-uv run ruff check .
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-The server needs access to the Aries backend, so most changes are easiest to check with the tests.
+**Windows.** Open PowerShell and paste:
 
-### Configuration
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
 
-Settings come from environment variables. [sample-env](sample-env) lists them all with comments. The main ones:
+Close the window and open a new one. Then check that it worked:
 
-| Variable | Default | What It Does |
-|----------|---------|--------------|
+```bash
+uv --version
+```
+
+You should see `uv` followed by a version number. Other ways to install are in the [uv install guide](https://docs.astral.sh/uv/getting-started/installation/).
+
+### Step 2: Get the Code
+
+```bash
+git clone https://github.com/Aries-Financial-inc/aries-mcp-server.git
+cd aries-mcp-server
+```
+
+No Git? On the GitHub page, click **Code** > **Download ZIP**, unzip it, and open a terminal in that folder.
+
+### Step 3: Install the Project
+
+```bash
+uv sync
+```
+
+uv downloads Python 3.13 if you don't have it, then the libraries. The first run takes a minute or two.
+
+### Step 4: Start the Server
+
+```bash
+uv run python -m app.main
+```
+
+After about 10 seconds you'll see a line like `Uvicorn running on http://0.0.0.0:8001`. Leave this window open. To stop the server, press **Ctrl+C**.
+
+### Step 5: Check That It Works
+
+Open `http://localhost:8001/health` in your browser. You should see:
+
+```json
+{"status":"healthy","dependencies":{"audit_mongodb":"not_configured","oauth_mongodb":"not_configured"}}
+```
+
+### Step 6: Connect Your AI App
+
+Use `http://localhost:8001/mcp` as the server URL in place of the hosted one. In Claude Code, for example:
+
+```bash
+claude mcp add --transport http aries-local http://localhost:8001/mcp --header "Authorization: Bearer YOUR_ARIES_ACCESS_TOKEN"
+```
+
+A server you run yourself has Aries sign-in turned off, so your AI app has to send an Aries access token with each request. That is what the `Authorization` header is for. The [Aries OAuth guide](https://finance.dev/api-reference/oauth2/overview) explains how to get a token. Without one, the tools are listed but every call returns `AUTH_UNAUTHORIZED`.
+
+The hosted server does this sign-in for you, which is why it is the easier way.
+
+### Change a Setting (Optional)
+
+The server runs without any settings. To change one, create a file named `.env` in the project folder with only the lines you need. For example:
+
+```text
+MCP_SERVER_PORT=9000
+PRIMARY_PREDICTION_TOOLS_ENABLED=true
+```
+
+Don't copy [sample-env](sample-env) as it is. It lists every setting with most values left blank, and blank values stop the server from starting. Copy only the lines you want and fill them in.
+
+| Setting | Default | What It Does |
+|---------|---------|--------------|
 | `MCP_SERVER_HOST` | `0.0.0.0` | Host the server binds to |
 | `MCP_SERVER_PORT` | `8001` | Port the server listens on |
+| `FINANCE_API_BASE_URL` | `https://api.aries.com` | The Aries API the server calls |
 | `TRADING_TOOLS_ENABLED` | `true` | Shows or hides the order tools |
 | `PRIMARY_PREDICTION_TOOLS_ENABLED` | `false` | Shows or hides the prediction market and election tools |
 | `LOG_LEVEL` | `INFO` | Logging level |
 
-### Docker
+### Run With Docker (Optional)
+
+If you use Docker, these two commands replace Steps 1 to 4:
 
 ```bash
 docker build -t aries-mcp-server .
@@ -405,7 +465,24 @@ docker run -d --name aries-mcp-server -p 8001:8001 aries-mcp-server
 
 The container runs as a non-root user.
 
-### Project Structure
+### If It Doesn't Start
+
+| Problem | Fix |
+|---------|-----|
+| `uv: command not found` | Close the terminal, open a new one, and try again. If it still fails, repeat Step 1. |
+| "address already in use" | Another program is using port 8001. Put `MCP_SERVER_PORT=9000` in a `.env` file and use that port in the URLs. |
+| An error that mentions `validation errors` | Your `.env` file has blank values. Remove the lines you didn't fill in. |
+| Tools return `AUTH_UNAUTHORIZED` | Your AI app isn't sending an Aries access token. See Step 6. |
+
+### For Contributors
+
+The server is written in Python 3.13 with [FastMCP](https://gofastmcp.com). To lint your changes:
+
+```bash
+uv run ruff check .
+```
+
+Project layout:
 
 ```
 app/                      Application entry point (app/main.py)
@@ -414,8 +491,6 @@ internal/
   transport/mcp/          MCP server, tools, tool descriptions, OAuth
   infra/                  Aries API client, storage, logging, metrics
 frontend/authorize-ui/    OAuth authorize page (React)
-tests/                    Test suite
-docs/                     Developer docs
 server.json               MCP Registry listing (com.aries/mcp)
 .well-known/mcp/          MCP manifest served by the server
 ```

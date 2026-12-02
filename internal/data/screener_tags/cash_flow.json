@@ -1,0 +1,254 @@
+[
+    {
+        "tag": "acquisitions",
+        "name": "Acquisitions",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An acquisition is a corporate action in which a company buys most, if not all, of another firm's ownership stakes to assume control of it. An acquisition occurs when a buying company obtains more than 50% ownership in a target company. As part of the exchange, the acquiring company often purchases the target company's stock and other assets, which allows the acquiring company to make decisions regarding the newly acquired assets without the approval of the target company s shareholders. Acquisitions can be paid for in cash, in the acquiring company's stock or a combination of both."
+    },
+    {
+        "tag": "cashincometaxespaid",
+        "name": "Cash Income Taxes Paid",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total amount of cash income taxes paid by the company for the period."
+    },
+    {
+        "tag": "cashinterestpaid",
+        "name": "Cash Interest Paid",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total amount of cash interest paid by the company for the period."
+    },
+    {
+        "tag": "cashinterestreceived",
+        "name": "Cash Interest Received",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total amount of cash interest received by the company for the period."
+    },
+    {
+        "tag": "divestitures",
+        "name": "Divestitures",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A divestiture is the partial or full disposal of a business unit through sale, exchange, closure or bankruptcy. A divestiture most commonly results from a management decision to cease operating a business unit because it is not part of a core competency. However, it may also occur if a business unit is deemed to be redundant after a merger or acquisition, if the disposal of a unit increases the resale value of the firm, or if a court requires the sale of a business unit to improve market competition."
+    },
+    {
+        "tag": "effectofexchangeratechanges",
+        "name": "Effect of Exchange Rate Changes",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The price of a nation s currency in terms of another currency. An exchange rate thus has two components, the domestic currency and a foreign currency, and can be quoted either directly or indirectly. In a direct quotation, the price of a unit of foreign currency is expressed in terms of the domestic currency. In an indirect quotation, the price of a unit of domestic currency is expressed in terms of the foreign currency. An exchange rate that does not have the domestic currency as one of the two currency components is known as a cross currency, or cross rate."
+    },
+    {
+        "tag": "increasedecreaseinoperatingcapital",
+        "name": "Changes in Operating Assets and Liabilities, net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Increase or decrease in operating capital measures the change in items from the balance sheet to adjust net income for changes in operating capital such as net working capital."
+    },
+    {
+        "tag": "issuanceofcommonequity",
+        "name": "Issuance of Common Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Issued shares are the authorized shares sold to and held by the shareholders of a company, regardless of whether they are insiders, institutional investors or the general public, as shown in the company s annual report. Issued shares include the stock a company sells publicly to generate capital and the stock given to insiders as part of their compensation packages. Unlike shares held as treasury stock, shares that have been retired are not included in this figure."
+    },
+    {
+        "tag": "issuanceofdebt",
+        "name": "Issuance of Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A debt issue is a fixed corporate or government obligation, such as a bond or debenture. A debt issue is a financial obligation that allows the issuer to raise funds by promising to repay the lender at a certain point in the future and in accordance with the terms of the contract. Debt issues include notes, bonds, certificates, mortgages, leases or other agreements between the issuer (the borrower) and lender. Debt issues, such as bonds, are issued by corporations to raise money for certain projects or to expand into new markets; municipalities, states and U.S. and foreign governments issue debt to finance a variety of projects such as social programs or infrastructure plans."
+    },
+    {
+        "tag": "issuanceofpreferredequity",
+        "name": "Issuance of Preferred Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A preferred stock is a class of ownership in a corporation that has a higher claim on its assets and earnings than common stock. Preferred shares generally have a dividend that must be paid out before dividends to common shareholders, and the shares usually do not carry voting rights."
+    },
+    {
+        "tag": "loansheldforsalenet",
+        "name": "Loans Held for Sale, Net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Loans originated with the intent of selling in the secondary market are classified as held-for-sale. Loans held-for-sale are carried at the lower of aggregate cost, net of deferred fees, deferred origination costs and effects of hedge accounting, or fair value."
+    },
+    {
+        "tag": "netcashfromcontinuingfinancingactivities",
+        "name": "Net Cash From Continuing Financing Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from continuing financing activities is an item on the cash flow statement that reports the aggregate change in a company's cash position resulting from any financing activity including the issuance and repurchase of equity, issuance and repayment of debt, payment of dividends and other financing activities."
+    },
+    {
+        "tag": "netcashfromcontinuinginvestingactivities",
+        "name": "Net Cash From Continuing Investing Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from continuing investing activities is an item on the cash flow statement that reports the aggregate change in a company's cash position resulting from any gains (or losses) from investments in the financial markets and operating subsidiaries and changes resulting from amounts spent on investments in capital assets such as plant and equipment not including discontinued operations."
+    },
+    {
+        "tag": "netcashfromcontinuingoperatingactivities",
+        "name": "Net Cash From Continuing Operating Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from operating activities (CFO) is an accounting item indicating the money a company brings in from ongoing, regular business activities, such as manufacturing and selling goods or providing a service. Cash flow from operating activities does not include long-term capital or investment costs. It does include earnings before interest and taxes plus depreciation minus taxes."
+    },
+    {
+        "tag": "netcashfromdiscontinuedfinancingactivities",
+        "name": "Net Cash From Discontinued Financing Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from discontinued financing activities is an item on the cash flow statement that reports the aggregate change in financing activities by discontinued operations."
+    },
+    {
+        "tag": "netcashfromdiscontinuedinvestingactivities",
+        "name": "Net Cash From Discontinued Investing Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from discontinued investing activities is an item on the cash flow statement that reports the aggregate change in investment activities by discontinued operations."
+    },
+    {
+        "tag": "netcashfromdiscontinuedoperatingactivities",
+        "name": "Net Cash From Discontinued Operating Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net cash from discontinued operating activities reflects all cash flow from discontinued meet income and other non cash adjustments and changes in operating capital."
+    },
+    {
+        "tag": "netcashfromfinancingactivities",
+        "name": "Net Cash From Financing Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A category in a company s cash flow statement that accounts for external activities that allow a firm to raise capital and repay investors, such as issuing cash dividends, adding or changing loans or issuing more stock. Cash flow from financing activities shows investors the company s financial strength. A company that frequently turns to new debt or equity for cash, for example, could have problems if the capital markets become less liquid."
+    },
+    {
+        "tag": "netcashfrominvestingactivities",
+        "name": "Net Cash From Investing Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from investing activities is an item on the cash flow statement that reports the aggregate change in a company's cash position resulting from any gains (or losses) from investments in the financial markets and operating subsidiaries and changes resulting from amounts spent on investments in capital assets such as plant and equipment."
+    },
+    {
+        "tag": "netcashfromoperatingactivities",
+        "name": "Net Cash From Operating Activities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash flow from operating activities (CFO) is an accounting item indicating the money a company brings in from ongoing, regular business activities, such as manufacturing and selling goods or providing a service. Cash flow from operating activities does not include long-term capital or investment costs. It does include earnings before interest and taxes plus depreciation minus taxes."
+    },
+    {
+        "tag": "netchangeincash",
+        "name": "Net Change in Cash & Equivalents",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash and cash equivalents refer to the line item on the balance sheet that reports the value of a company's assets that are cash or can be converted into cash immediately. These include bank accounts, marketable securities, commercial paper, Treasury bills and short-term government bonds with a maturity date of three months or less. Marketable securities and money market holdings are considered cash equivalents because they are liquid and not subject to material fluctuations in value."
+    },
+    {
+        "tag": "netchangeindeposits",
+        "name": "Net Change in Deposits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The net change in deposits are the increase or (decrease) in the deposits of customers with the bank or financial institution including both interest bearing deposits and non-interest bearing deposits."
+    },
+    {
+        "tag": "netincreaseinfedfundssold",
+        "name": "Net Increase in Fed Funds Sold",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Federal funds sold and federal funds purchased consist of unsecured advances of excess balances in reserve accounts held at Federal Reserve banks. When the Company advances federal funds to a third party, it is selling its excess reserves. Similarly, when the Company receives federal funds, the Company is purchasing reserves from a third party. These interest-bearing transactions typically have an original maturity of one business day."
+    },
+    {
+        "tag": "noncashadjustmentstonetincome",
+        "name": "Non-Cash Adjustments to Reconcile Net Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The first adjustments made to the net income balance involve non-cash transactions that have increased or decreased the amount of net income or loss reported by the entity during the financial reporting period. The most common non-cash transaction to be adjusted involves depreciation expense or amortization. Depreciation or amortization expense occurs when the value of an owned asset is reduced to reflect a write-down in the remaining useful life of that asset. Since no cash has been actually exchanged, the amount of depreciation or amortization expense must be added back to the amount of net income or loss reported by the entity."
+    },
+    {
+        "tag": "otherfinancingactivitiesnet",
+        "name": "Other Financing Activities, Net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other financing activities are all amounts that are not classified by other line items in the financing activities section."
+    },
+    {
+        "tag": "otherinvestingactivitiesnet",
+        "name": "Other Investing Activities, net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other investment activities are all amounts that are not classified by other line items in the investing activities section."
+    },
+    {
+        "tag": "othernetchangesincash",
+        "name": "Other Net Changes in Cash",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Represents all other adjustments to cash to reconcile change in cash."
+    },
+    {
+        "tag": "paymentofdividends",
+        "name": "Payment of Dividends",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A cash dividend is money paid to stockholders, normally out of the corporation's current earnings or accumulated profits. Not all companies pay a dividend. Usually, the board of directors determines if a dividend is desirable for their particular company based upon various financial and economic factors."
+    },
+    {
+        "tag": "provisionforloanlosses",
+        "name": "Provision For Loan Losses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A loan loss provision is an expense set aside as an allowance for uncollected loans and loan payments. This provision is used to cover a number of factors associated with potential loan losses including bad loans, customer defaults and renegotiated terms of a loan that incur lower than previously estimated payments. Loan loss provisions are an adjustment to loan loss reserves and can also be known as valuation allowances."
+    },
+    {
+        "tag": "purchaseofinvestments",
+        "name": "Purchase of Investment Securities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The purchase of investment is the total amount paid by the company to accumulate new investments not held until the current period."
+    },
+    {
+        "tag": "purchaseofplantpropertyandequipment",
+        "name": "Purchase of Property, Leasehold Improvements and Equipment",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Property, plant and equipment (PP&E) is a company asset that is vital to business operations but cannot be easily liquidated, and depending on the nature of a company's business, the total value of PP&E can range from very low to extremely high compared to total assets. International accounting standard 16 deals with the accounting treatment of PP&E. It is listed separately in most financial statements because it is treated differently in accounting statements, and improvements, replacements and betterments can pose accounting issues depending on how the costs are recorded."
+    },
+    {
+        "tag": "repaymentofdebt",
+        "name": "Repayment of Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Repayment is the act of paying back money previously borrowed from a lender. Repayment usually takes the form of periodic payments that normally include part principal plus interest in each payment. Failure to keep up with repayments of debt can force a person to declare bankruptcy and severely affect his credit rating."
+    },
+    {
+        "tag": "repurchaseofcommonequity",
+        "name": "Repurchase of Common Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Stock repurchase may be viewed as an alternative to paying dividends in that it is another method of returning cash to investors. A stock repurchase occurs when a company asks stockholders to tender their shares for repurchase by the company. There are several reasons why a stock repurchase can increase value for stockholders. First, a repurchase can be used to restructure the company's capital structure without increasing the company's debt load. Additionally, rather than a company changing its dividend policy, it can offer value to its stockholders through stock repurchases, keeping in mind that capital gains taxes are lower than taxes on dividends."
+    },
+    {
+        "tag": "repurchaseofpreferredequity",
+        "name": "Repurchase of Preferred Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Stock repurchase may be viewed as an alternative to paying dividends in that it is another method of returning cash to investors. A stock repurchase occurs when a company asks stockholders to tender their shares for repurchase by the company. There are several reasons why a stock repurchase can increase value for stockholders. First, a repurchase can be used to restructure the company's capital structure without increasing the company's debt load. Additionally, rather than a company changing its dividend policy, it can offer value to its stockholders through stock repurchases, keeping in mind that capital gains taxes are lower than taxes on dividends."
+    },
+    {
+        "tag": "saleofinvestments",
+        "name": "Sale and/or Maturity of Investments",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The sale of investment are the total amount of proceeds from the sale or maturity of investments during the period."
+    },
+    {
+        "tag": "saleofplantpropertyandequipment",
+        "name": "Sale of Property, Leasehold Improvements and Equipment",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The sale of PP&E is the amount received by the company from the sale of PP&E during the period."
+    }
+]

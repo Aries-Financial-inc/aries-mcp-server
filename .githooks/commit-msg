@@ -1,0 +1,34 @@
+#!/bin/bash
+# Commit message hook to validate Conventional Commits format
+# Allows: type: message, type(scope): message, type!: message, type(scope)!: message
+
+commit_msg_file="$1"
+commit_msg=$(cat "$commit_msg_file")
+
+# Pattern to match conventional commits with optional scope and optional ! marker
+# Matches: type: message, type(scope): message, type!: message, type(scope)!: message
+pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\(.+\))?(!)?: .+'
+
+if ! echo "$commit_msg" | grep -qE "$pattern"; then
+  echo "❌ Invalid commit message format!"
+  echo ""
+  echo "Commit messages must follow Conventional Commits format:"
+  echo "  <type>: <message>"
+  echo "  <type>(<scope>): <message>"
+  echo "  <type>!: <message>"
+  echo "  <type>(<scope>)!: <message>"
+  echo ""
+  echo "Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert"
+  echo ""
+  echo "Examples:"
+  echo "  feat: add new API endpoint"
+  echo "  fix: handle timeout errors"
+  echo "  feat!: breaking change to API"
+  echo "  feat(auth)!: breaking change in auth module"
+  echo ""
+  echo "Your message:"
+  echo "  $commit_msg"
+  exit 1
+fi
+
+exit 0
