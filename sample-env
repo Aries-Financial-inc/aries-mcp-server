@@ -1,0 +1,261 @@
+# Aries MCP Server - Sample Environment Configuration
+# Copy this file to .env and modify as needed
+
+# =============================================================================
+# Server Configuration
+# =============================================================================
+
+# Host address to bind the MCP server
+MCP_SERVER_HOST=
+
+# Port for the MCP server
+MCP_SERVER_PORT=
+
+# Enable stateless HTTP mode (true/false, default: true)
+MCP_STATELESS_HTTP=
+
+# Expose the 9 prediction tools (true/false, default: false): the 5
+# prediction-market tools (history, batch history, search, event contracts,
+# base event) and the 4 election-outlook tools (House, Senate and Governor
+# outlooks, House districts). When false they are hidden from tools/list and a
+# call to one fails as an unknown tool.
+PRIMARY_PREDICTION_TOOLS_ENABLED=false
+
+# Expose the order tools (true/false, default: true): preview_order,
+# place_order, update_order, cancel_order and the four prediction order tools
+# (place, replace, cancel, mass cancel). Set false for the ChatGPT plugin
+# deployment: OpenAI's plugin guidelines (5.2.b) ban executing investment
+# trades. When false they are hidden from tools/list, a call to one fails as an
+# unknown tool, and the server instructions drop the trading wording.
+TRADING_TOOLS_ENABLED=true
+
+# OpenAI plugin domain verification token, from the submission portal. Served
+# as plain text at /.well-known/openai-apps-challenge. Public by design, not a
+# secret. Leave empty to return 404 there.
+OPENAI_APPS_CHALLENGE_TOKEN=
+
+# =============================================================================
+# Finance API Configuration
+# =============================================================================
+
+# Base URL for the Finance API
+FINANCE_API_BASE_URL=
+
+# =============================================================================
+# HTTP Client Configuration
+# =============================================================================
+
+# Request timeout in seconds
+ARIES_HTTP_TIMEOUT=
+
+# Maximum keepalive connections per client
+ARIES_HTTP_MAX_KEEPALIVE=
+
+# Maximum total connections per client
+ARIES_HTTP_MAX_CONNECTIONS=
+
+# Maximum number of clients in the pool (one per unique token)
+MCP_CLIENT_POOL_SIZE=
+
+# Cleanup interval for unused clients (in seconds)
+MCP_POOL_CLEANUP_INTERVAL=
+
+# =============================================================================
+# Observability
+# =============================================================================
+
+# Logging level (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+LOG_LEVEL=
+
+# =============================================================================
+# Tavily API Configuration
+# =============================================================================
+
+# Tavily API key for web search functionality
+TAVILY_API_KEY=
+
+# =============================================================================
+# OAuth 2.1 Configuration (FastMCP OAuthProxy)
+# =============================================================================
+
+# Enable OAuth 2.1 authentication (true/false)
+# When disabled, the MCP server accepts unauthenticated requests
+OAUTH_ENABLED=true
+
+# Full OAuth redirect URI (optional - alternative to OAUTH_BASE_URL + OAUTH_REDIRECT_PATH)
+# If set, this takes precedence over OAUTH_BASE_URL and OAUTH_REDIRECT_PATH
+OAUTH_REDIRECT_URI=
+
+# Public base URL of the MCP server (optional if OAUTH_REDIRECT_URI is set)
+# Example: https://your-domain.com/mcp or http://localhost:8001/mcp
+OAUTH_BASE_URL=
+
+# Upstream OAuth provider authorization endpoint
+# Example: https://your-provider.com/oauth/authorize
+OAUTH_UPSTREAM_AUTHORIZATION_ENDPOINT=
+
+# Upstream OAuth provider token endpoint
+# Example: https://your-provider.com/oauth/token
+OAUTH_UPSTREAM_TOKEN_ENDPOINT=
+
+
+# JWKS URI for JWT token validation
+# Example: https://your-provider.com/.well-known/jwks.json
+OAUTH_JWKS_URI=
+
+# Expected JWT issuer (must match the 'iss' claim in tokens)
+# Example: https://your-provider.com
+OAUTH_ISSUER=
+
+# Expected JWT audience (must match the 'aud' claim in tokens)
+# This is typically your application/client ID
+OAUTH_AUDIENCE=
+
+# Forward PKCE parameters to upstream provider (default: true)
+# Set to false only if your OAuth provider doesn't support PKCE
+OAUTH_FORWARD_PKCE=true
+
+# Accept pre-registered client IDs from Aries (default: false)
+# When true, unknown client_ids are auto-registered and passed through to
+# Aries as the upstream client (PKCE-only)
+OAUTH_ACCEPT_PRE_REGISTERED_CLIENT_IDS=false
+
+# SERVICE KEY MODE (use with OAUTH_ACCEPT_PRE_REGISTERED_CLIENT_IDS=false)
+# Set this to the client key Aries issues to this service. Every user then signs in
+# with this one client, the way TradingView signs in with its own key, and sees no
+# client-ID page. It is a public client: client_id plus PKCE (OAUTH_FORWARD_PKCE=true,
+# required), no secret. OAUTH_UPSTREAM_CLIENT_SECRET is not used in this mode.
+# The client's redirect URIs must include ${OAUTH_BASE_URL}${OAUTH_REDIRECT_PATH}.
+# Leave it empty to keep the per-user pre-registered mode above.
+# Deployments read it from the secret store (ExternalSecret), not plain env; see
+# docs/plans/oauth-service-key-dcr/06-rollout.md section 6.2.
+OAUTH_UPSTREAM_CLIENT_ID=
+
+# Show the OAuth consent interstitial before redirecting to the upstream IdP (default: false)
+# When false, authorization proceeds directly to the upstream provider without an
+# intermediate "Application Access Request" screen (recommended when all clients are pre-approved)
+OAUTH_REQUIRE_CONSENT=false
+
+# HTTP timeout in seconds for calls to the upstream IdP token endpoint (default: 30)
+OAUTH_HTTP_TIMEOUT_SECONDS=30
+
+# Lifetime in seconds of the authorization codes this proxy issues (default: 300)
+# Codes are single-use; RFC 6749 recommends 10 minutes maximum
+OAUTH_AUTH_CODE_EXPIRY_SECONDS=300
+
+# Fallback upstream access-token lifetime in seconds, used only when the IdP omits
+# expires_in (default: 3300 = 55 min). Match your Cognito app-client setting: too high
+# and the proxy treats an expired upstream token as live, so tool calls 401.
+OAUTH_UPSTREAM_ACCESS_TOKEN_SECONDS=3300
+
+# Lifetime in seconds of an in-flight authorization transaction (default: 900 = 15 min)
+# DO NOT CHANGE. Must equal the TTL FastMCP's OAuthProxy hardcodes when it stores the
+# transaction (oauth_proxy/proxy.py: ttl=15*60). A mismatch corrupts the remaining-
+# lifetime calculation used to re-store a transaction after a failed IdP exchange.
+OAUTH_TRANSACTION_LIFETIME_SECONDS=900
+
+# Stand-in redirect_uri for synthesized (non-DCR) clients (default: http://localhost)
+# Not a validation target - nothing is compared against it. The allowlist below is what
+# gates where a browser may be sent.
+OAUTH_PLACEHOLDER_REDIRECT_URI=http://localhost
+
+# Comma-separated allowlist of redirect URI patterns MCP clients may use.
+#
+# SECURITY CONTROL - do not leave this empty or unset. It is the only thing stopping
+# someone who knows any valid pre-registered Aries client_id from pointing
+# /authorize at their own callback, having a victim authenticate, and collecting the
+# victim's authorization code. PKCE does not help: the attacker picks the verifier.
+#
+# Wildcards: host is exact apart from a leading "*." subdomain wildcard, port may be
+# "*", path uses fnmatch. URIs with userinfo or dot-segments are rejected, so
+# "http://localhost@evil.com/cb" cannot match a loopback pattern. Loopback wildcards
+# follow RFC 8252 section 7.3 (MCP clients bind a dynamic port).
+#
+# Drop the loopback entries for a deployment that only serves the claude.ai connector;
+# keep them if local dev, Claude Desktop, MCP Inspector, or the tools/oauth_*.py smoke
+# scripts need to authenticate against it.
+OAUTH_ALLOWED_CLIENT_REDIRECT_URIS=https://claude.ai/api/mcp/*,https://claude.com/api/mcp/*,http://localhost:*,http://127.0.0.1:*
+
+# =============================================================================
+# OAuth Storage Backend Configuration
+# =============================================================================
+
+# OAuth storage backend: "memory" or "mongodb" (default: memory)
+# memory: In-memory storage (data lost on restart, not suitable for multi-replica)
+# mongodb: MongoDB storage (persistent, suitable for production/multi-replica)
+OAUTH_STORAGE_BACKEND=mongodb
+
+# MongoDB connection URI 
+# Example: mongodb://localhost:27017 or mongodb+srv://user:pass@cluster.mongodb.net
+MONGODB_URI=
+
+# MongoDB database name for OAuth storage 
+OAUTH_MONGODB_DATABASE=
+
+# MongoDB collection name for OAuth storage
+OAUTH_MONGODB_COLLECTION=oauth_state
+
+# Database and collection for audit documents
+MONGODB_NAME=aries-mcp-server
+MONGO_COLLECTION_NAME=tool_calls
+
+# TCP connection pool sizes
+MONGO_MIN_POOL_SIZE=30
+MONGO_MAX_POOL_SIZE=150
+
+# Timeouts (milliseconds)
+MONGO_MAX_IDLE_TIME_MS=60000
+MONGO_CONNECT_TIMEOUT_MS=5000
+MONGO_SERVER_SELECTION_TIMEOUT_MS=5000
+
+# App-level concurrency control (semaphore)
+MONGO_MAX_CONCURRENT_OPS=100
+MONGO_MAX_CONCURRENT_SCALE=500
+
+# Retry behaviour for transient write errors
+MONGO_MAX_RETRIES=3
+MONGO_RETRY_BASE_DELAY=0.1
+
+# Connectivity watchdog (see docs/MONGODB_OUTAGE_HANDLING.md)
+# Exit so the orchestrator restarts the pod when MongoDB stays unreachable
+MONGO_RESTART_ON_UNREACHABLE=true
+# Retry delays (seconds, JSON list) after a failed ping, before giving up
+MONGO_RECONNECT_DELAYS_S=[5,10,15]
+# How often the running server re-checks MongoDB (seconds)
+MONGO_WATCHDOG_INTERVAL_S=15
+
+# =============================================================================
+# S3 WORM Compliance Archival (SEC Rule 17a-4 / FINRA Rule 4511)
+# =============================================================================
+
+# Enable S3 WORM archival (true/false, default: false)
+# Set to true in production environments with a configured WORM bucket.
+# Leave false for local development -- no bucket or AWS credentials needed.
+S3_WORM_ENABLED=false
+
+# S3 bucket name with Object Lock enabled (COMPLIANCE mode)
+# Required when S3_WORM_ENABLED=true
+S3_WORM_BUCKET_NAME=
+
+# AWS region where the WORM bucket resides
+S3_WORM_REGION=us-east-1
+
+# Optional: IAM Role ARN to assume for cross-account bucket access
+# Leave empty to use the instance/task role directly
+S3_WORM_ROLE_ARN=
+
+# Retry behaviour for transient S3 errors
+S3_WORM_MAX_RETRIES=3
+S3_WORM_RETRY_BASE_DELAY=0.1
+
+# WORM retention period in years (default: 6 per FINRA Rule 4511)
+S3_WORM_RETENTION_YEARS=6
+
+# =============================================================================
+# Tool description compaction (primary server) — disabled by default
+# =============================================================================
+# true shrinks every tool's description + input schema at startup
+# (internal/transport/mcp/schema_slim.py). The shared output_type rules block
+# is stripped, so the consuming agent must carry that guidance itself.
+# false = full descriptions, unchanged.
+MCP_COMPACT_TOOL_DESCRIPTIONS_ENABLED=false

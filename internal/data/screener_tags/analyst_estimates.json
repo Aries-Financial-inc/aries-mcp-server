@@ -1,0 +1,986 @@
+[
+    {
+        "tag": "fy_1_eps_est_cnt_rev_down_1m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised downward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_down_1w",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised downward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_down_2m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised downward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_down_3m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised downward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_down_4m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised downward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_down_5m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised downward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_up_1m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised upward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_up_1w",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised upward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_up_2m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised upward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_up_3m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised upward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_up_4m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised upward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_cnt_rev_up_5m",
+        "name": "FY 1 Earnings per Share (EPS) number of estimates revised upward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_count",
+        "name": "FY 1 Number of EPS estimates for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_high",
+        "name": "FY 1 Earnings per share (EPS) high estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_low",
+        "name": "FY 1 Earnings per share (EPS) low estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_mean",
+        "name": "FY 1 Earnings per share (EPS) mean estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_median",
+        "name": "FY 1 Estimated earnings per share (EPS) median for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_pct_chg",
+        "name": "FY 1 Earnings per share (EPS) percent change from the prior period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_pct_chg_1w",
+        "name": "FY 1 Earnings per Share (EPS) percent change of estimate in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_eps_est_std_dev",
+        "name": "FY 1 Earnings per share (EPS) standard deviation in estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_cnt_rev_down_1m",
+        "name": "FY 1 Sales number of estimates revised downward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_cnt_rev_down_1w",
+        "name": "FY 1 Sales number of estimates revised downward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_cnt_rev_down_3m",
+        "name": "FY 1 Sales number of estimates revised downward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_cnt_rev_up_1m",
+        "name": "FY 1 Sales number of estimates revised upward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_cnt_rev_up_1w",
+        "name": "FY 1 Sales number of estimates revised upward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_cnt_rev_up_3m",
+        "name": "FY 1 Sales number of estimates revised upward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_count",
+        "name": "FY 1 Sales number of estimates for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_high",
+        "name": "FY 1 Sales high estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_low",
+        "name": "FY 1 Sales low estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_mean",
+        "name": "FY 1 Sales mean estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_median",
+        "name": "FY 1 Sales median estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_pct_chg_1m",
+        "name": "FY 1 Sales percent change of estimate in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_pct_chg_1w",
+        "name": "FY 1 Sales percent change of estimate in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_pct_chg_3m",
+        "name": "FY 1 Sales percent change of estimate in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_1_sales_est_std_dev",
+        "name": "FY 1 Sales standard deviation of estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_down_1m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised downward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_down_1w",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised downward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_down_2m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised downward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_down_3m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised downward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_down_4m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised downward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_down_5m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised downward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_up_1m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised upward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_up_1w",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised upward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_up_2m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised upward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_up_3m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised upward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_up_4m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised upward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_cnt_rev_up_5m",
+        "name": "FY 2 Earnings per Share (EPS) number of estimates revised upward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_count",
+        "name": "FY 2 Number of EPS estimates for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_high",
+        "name": "FY 2 Earnings per share (EPS) high estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_low",
+        "name": "FY 2 Earnings per share (EPS) low estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_mean",
+        "name": "FY 2 Earnings per share (EPS) mean estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_median",
+        "name": "FY 2 Estimated earnings per share (EPS) median for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_pct_chg",
+        "name": "FY 2 Earnings per share (EPS) percent change from the prior period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_pct_chg_1w",
+        "name": "FY 2 Earnings per Share (EPS) percent change of estimate in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_eps_est_std_dev",
+        "name": "FY 2 Earnings per share (EPS) standard deviation in estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_cnt_rev_down_1m",
+        "name": "FY 2 Sales number of estimates revised downward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_cnt_rev_down_1w",
+        "name": "FY 2 Sales number of estimates revised downward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_cnt_rev_down_3m",
+        "name": "FY 2 Sales number of estimates revised downward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_cnt_rev_up_1m",
+        "name": "FY 2 Sales number of estimates revised upward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_cnt_rev_up_1w",
+        "name": "FY 2 Sales number of estimates revised upward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_cnt_rev_up_3m",
+        "name": "FY 2 Sales number of estimates revised upward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_count",
+        "name": "FY 2 Sales number of estimates for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_high",
+        "name": "FY 2 Sales high estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_low",
+        "name": "FY 2 Sales low estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_mean",
+        "name": "FY 2 Sales mean estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_median",
+        "name": "FY 2 Sales median estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_pct_chg_1m",
+        "name": "FY 2 Sales percent change of estimate in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_pct_chg_1w",
+        "name": "FY 2 Sales percent change of estimate in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_pct_chg_3m",
+        "name": "FY 2 Sales percent change of estimate in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "fy_2_sales_est_std_dev",
+        "name": "FY 2 Sales standard deviation of estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt",
+        "name": "Long-Term Growth (LTG) number of estimates",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down",
+        "name": "Long-term growth (LTG) number of revisions down for the period",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down_1m",
+        "name": "Long-Term Growth (LTG) number of estimates revised downward in 1 month for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down_1w",
+        "name": "Long-Term Growth (LTG) number of estimates revised downward in 1 week for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down_2m",
+        "name": "Long-Term Growth (LTG) number of estimates revised downward in 2 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down_3m",
+        "name": "Long-Term Growth (LTG) number of estimates revised downward in 3 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down_4m",
+        "name": "Long-Term Growth (LTG) number of estimates revised downward in 4 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_down_5m",
+        "name": "Long-Term Growth (LTG) number of estimates revised downward in 5 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up",
+        "name": "Long-term growth (LTG) number of revisions up for the period",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up_1m",
+        "name": "Long-Term Growth (LTG) number of estimates revised upward in 1 month for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up_1w",
+        "name": "Long-Term Growth (LTG) number of estimates revised upward in 1 week for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up_2m",
+        "name": "Long-Term Growth (LTG) number of estimates revised upward in 2 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up_3m",
+        "name": "Long-Term Growth (LTG) number of estimates revised upward in 3 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up_4m",
+        "name": "Long-Term Growth (LTG) number of estimates revised upward in 4 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_cnt_rev_up_5m",
+        "name": "Long-Term Growth (LTG) number of estimates revised upward in 5 months for the period",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_high",
+        "name": "Long-Term Growth (LTG) high estimate",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_low",
+        "name": "Long-Term Growth (LTG) low estimate",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_mean",
+        "name": "Long-Term Growth (LTG) mean estimate",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_mean_1m_ago",
+        "name": "Long-Term Growth (LTG) mean estimate 1 month ago",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_mean_1w_ago",
+        "name": "Long-Term Growth (LTG) mean estimate 1 week ago",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_mean_2m_ago",
+        "name": "Long-Term Growth (LTG) mean estimate 2 months ago",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_mean_3m_ago",
+        "name": "Long-Term Growth (LTG) mean estimate 3 months ago",
+        "type": "LTG Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_median",
+        "name": "Long-Term Growth (LTG) median estimate",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "ltg_est_std_dev",
+        "name": "Long-term growth (LTG) standard deviation of estimate for the period",
+        "type": "LTG Estimate Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_down_1m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised downward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_down_1w",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised downward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_down_2m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised downward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_down_3m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised downward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_down_4m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised downward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_down_5m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised downward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_up_1m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised upward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_up_1w",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised upward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_up_2m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised upward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_up_3m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised upward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_up_4m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised upward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_cnt_rev_up_5m",
+        "name": "QTR 1 Earnings per Share (EPS) number of estimates revised upward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_count",
+        "name": "QTR 1 Number of EPS estimates for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_high",
+        "name": "QTR 1 Earnings per share (EPS) high estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_low",
+        "name": "QTR 1 Earnings per share (EPS) low estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_mean",
+        "name": "QTR 1 Earnings per share (EPS) mean estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_median",
+        "name": "QTR 1 Estimated earnings per share (EPS) median for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_pct_chg",
+        "name": "QTR 1 Earnings per share (EPS) percent change from the prior period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_pct_chg_1w",
+        "name": "QTR 1 Earnings per Share (EPS) percent change of estimate in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_eps_est_std_dev",
+        "name": "QTR 1 Earnings per share (EPS) standard deviation in estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_cnt_rev_down_1m",
+        "name": "QTR 1 Sales number of estimates revised downward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_cnt_rev_down_1w",
+        "name": "QTR 1 Sales number of estimates revised downward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_cnt_rev_down_3m",
+        "name": "QTR 1 Sales number of estimates revised downward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_cnt_rev_up_1m",
+        "name": "QTR 1 Sales number of estimates revised upward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_cnt_rev_up_1w",
+        "name": "QTR 1 Sales number of estimates revised upward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_cnt_rev_up_3m",
+        "name": "QTR 1 Sales number of estimates revised upward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_count",
+        "name": "QTR 1 Sales number of estimates for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_high",
+        "name": "QTR 1 Sales high estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_low",
+        "name": "QTR 1 Sales low estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_mean",
+        "name": "QTR 1 Sales mean estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_median",
+        "name": "QTR 1 Sales median estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_pct_chg_1m",
+        "name": "QTR 1 Sales percent change of estimate in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_pct_chg_1w",
+        "name": "QTR 1 Sales percent change of estimate in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_pct_chg_3m",
+        "name": "QTR 1 Sales percent change of estimate in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_1_sales_est_std_dev",
+        "name": "QTR 1 Sales standard deviation of estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_down_1m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised downward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_down_1w",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised downward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_down_2m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised downward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_down_3m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised downward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_down_4m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised downward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_down_5m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised downward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_up_1m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised upward in 1 month for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_up_1w",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised upward in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_up_2m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised upward in 2 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_up_3m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised upward in 3 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_up_4m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised upward in 4 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_cnt_rev_up_5m",
+        "name": "QTR 2 Earnings per Share (EPS) number of estimates revised upward in 5 months for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_count",
+        "name": "QTR 2 Number of EPS estimates for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_high",
+        "name": "QTR 2 Earnings per share (EPS) high estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_low",
+        "name": "QTR 2 Earnings per share (EPS) low estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_mean",
+        "name": "QTR 2 Earnings per share (EPS) mean estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_median",
+        "name": "QTR 2 Estimated earnings per share (EPS) median for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_pct_chg",
+        "name": "QTR 2 Earnings per share (EPS) percent change from the prior period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_pct_chg_1w",
+        "name": "QTR 2 Earnings per Share (EPS) percent change of estimate in 1 week for the period",
+        "type": "EPS Estimate Trend",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_eps_est_std_dev",
+        "name": "QTR 2 Earnings per share (EPS) standard deviation in estimate for the period",
+        "type": "Sequenced EPS Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_cnt_rev_down_1m",
+        "name": "QTR 2 Sales number of estimates revised downward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_cnt_rev_down_1w",
+        "name": "QTR 2 Sales number of estimates revised downward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_cnt_rev_down_3m",
+        "name": "QTR 2 Sales number of estimates revised downward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_cnt_rev_up_1m",
+        "name": "QTR 2 Sales number of estimates revised upward in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_cnt_rev_up_1w",
+        "name": "QTR 2 Sales number of estimates revised upward in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_cnt_rev_up_3m",
+        "name": "QTR 2 Sales number of estimates revised upward in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_count",
+        "name": "QTR 2 Sales number of estimates for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_high",
+        "name": "QTR 2 Sales high estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_low",
+        "name": "QTR 2 Sales low estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_mean",
+        "name": "QTR 2 Sales mean estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_median",
+        "name": "QTR 2 Sales median estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_pct_chg_1m",
+        "name": "QTR 2 Sales percent change of estimate in 1 month for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_pct_chg_1w",
+        "name": "QTR 2 Sales percent change of estimate in 1 week for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_pct_chg_3m",
+        "name": "QTR 2 Sales percent change of estimate in 3 months for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    },
+    {
+        "tag": "qtr_2_sales_est_std_dev",
+        "name": "QTR 2 Sales standard deviation of estimate for the period",
+        "type": "Sequenced Sales Est Stat",
+        "units": "Number"
+    }
+]

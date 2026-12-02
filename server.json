@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aries/mcp",
+  "title": "Aries MCP",
+  "description": "Research and trade stocks, options, and prediction markets in your Aries brokerage account.",
+  "version": "1.3.0",
+  "websiteUrl": "https://finance.dev/mcp-server",
+  "icons": [
+    {
+      "src": "https://finance.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.aries.com/mcp"
+    }
+  ]
+}

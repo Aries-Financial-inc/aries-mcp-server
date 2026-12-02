@@ -1,0 +1,618 @@
+[
+    {
+        "tag": "accountspayable",
+        "name": "Accounts Payable",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Accounts payable (AP) is an accounting entry that represents an entity's obligation to pay off a short-term debt to its creditors. On many balance sheets, the accounts payable entry appears under the heading current liabilities. Another common usage of AP refers to a business department or division that is responsible for making payments owed by the company to suppliers and other creditors."
+    },
+    {
+        "tag": "accountsreceivable",
+        "name": "Accounts Receivable",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Accounts receivable refers to the outstanding invoices a company has or the money the company is owed from its clients. The phrase refers to accounts a business has a right to receive because it has delivered a product or service. Receivables essentially represent a line of credit extended by a company and due within a relatively short time period, ranging from a few days to a year."
+    },
+    {
+        "tag": "accruedexpenses",
+        "name": "Accrued Expenses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An accrued expense is an accounting expense recognized in the books before it is paid for. It is a liability, and is usually current. These expenses are typically periodic and documented on a company's balance sheet due to the high probability that they will be collected."
+    },
+    {
+        "tag": "accruedinterestpayable",
+        "name": "Accrued Interest Payable",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Accrued interest is the amount of loan interest that has already occurred, but has not yet been paid to the lender by the borrower. The accrued interest will be reported by the borrower as both. an expense on its income statement, and. a current liability on its balance sheet."
+    },
+    {
+        "tag": "accruedinvestmentincome",
+        "name": "Accrued Investment Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Accrued investment income includes interest or dividends earned but not yet received. Since it has been earned and the amounts are normally expected within a year, accrued investment income is considered a current asset and recorded on the company's balance sheet."
+    },
+    {
+        "tag": "accumulateddepreciation",
+        "name": "Accumulated Depreciation",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Accumulated depreciation is the cumulative depreciation of an asset up to a single point in its life. An asset's carrying value on the balance sheet is the difference between its purchase price and accumulated depreciation. A company buys and holds an asset on the balance sheet until the salvage value matches the carrying value."
+    },
+    {
+        "tag": "allowanceforloanandleaselosses",
+        "name": "Allowance for Loan and Lease Losses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The allowance for loan and lease losses is the accumulated expected loss the bank expects to realize on it's loan and lease portfolio, offset by actual write downs and charge offs."
+    },
+    {
+        "tag": "aoci",
+        "name": "Accumulated Other Comprehensive Income / (Loss)",
+        "type": "Metric",
+        "units": "USD",
+        "description": "OCI represents all accumulated other comprehensive income of the company from the other comprehensive income statement."
+    },
+    {
+        "tag": "assetretirementandlitigationobligation",
+        "name": "Asset Retirement Reserve & Litigation Obligation",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An accounting rule established by Financial Accounting Standards Board Rule No. 143 in June 2001 that requires public companies to recognize the fair value of retirement obligations for tangible, long-lived assets in order to make their balance sheets more accurate. This focus on the balance sheet represents a change from the income-statement approach many businesses previously used."
+    },
+    {
+        "tag": "bankersacceptances",
+        "name": "Bankers Acceptance Outstanding",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Bankers' acceptance. A banker's acceptance, is a promised future payment, or time draft, which is accepted and guaranteed by a bank and drawn on a deposit at the bank. The banker's acceptance specifies the amount of money, the date, and the person to whom the payment is due."
+    },
+    {
+        "tag": "capitalleaseobligations",
+        "name": "Capital Lease Obligations",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A capital lease is a contract entitling a renter to a temporary use of an asset, and such a lease has economic characteristics of asset ownership for accounting purposes. The capital lease requires a renter to add assets and liabilities associated with the lease if the rental contract meets specific requirements. In substance, a capital lease is considered a purchase of an asset, while an operating lease is handled as a true lease under generally accepted accounting principles (GAAP)."
+    },
+    {
+        "tag": "cashandequivalents",
+        "name": "Cash & Equivalents",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Cash and cash equivalents refer to the line item on the balance sheet that reports the value of a company's assets that are cash or can be converted into cash immediately. These include bank accounts, marketable securities, commercial paper, Treasury bills and short-term government bonds with a maturity date of three months or less. Marketable securities and money market holdings are considered cash equivalents because they are liquid and not subject to material fluctuations in value."
+    },
+    {
+        "tag": "claimsandclaimexpenses",
+        "name": "Claims and Claim Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Expenses of adjusting claims for example, allocated claim expenses; court costs, fees, and expenses of independent adjusters, lawyers, witnesses, and other expenses that can be charged to specific claims; and unallocated claim expenses that represent salaries and other overhead expenses that are incurred in adjusting ..."
+    },
+    {
+        "tag": "commitmentsandcontingencies",
+        "name": "Commitments & Contingencies",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Contingency is a potential negative event which may occur in the future such as a natural disaster, fraudulent activity or a terrorist attack. In finance, managers often attempt to identify and plan for any contingencies that they feel may occur with any significant likelihood. To mitigate risk, financial managers often err on the conservative side, assuming slightly worse-than-expected outcomes, and arranging a company's affairs so that it can weather negative outcomes with the least distress possible."
+    },
+    {
+        "tag": "commonequity",
+        "name": "Common Stock",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Common stock is a security that represents ownership in a corporation. Holders of common stock exercise control by electing a board of directors and voting on corporate policy. Common stockholders are on the bottom of the priority ladder for ownership structure; in the event of liquidation, common shareholders have rights to a company's assets only after bondholders, preferred shareholders and other debtholders are paid in full."
+    },
+    {
+        "tag": "currentdeferredrevenue",
+        "name": "Current Deferred Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The current deferred revenue is the total amount of revenue to be realized over the coming year, where amounts have been prepaid, but the revenue had yet to be recognized."
+    },
+    {
+        "tag": "currentdeferredtaxassets",
+        "name": "Current Deferred & Refundable Income Taxes",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Tax refunds are a return of excess amounts of income tax that a taxpayer has paid to the state or federal government throughout the past year."
+    },
+    {
+        "tag": "currentdeferredtaxliabilities",
+        "name": "Current Deferred & Payable Income Tax Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Income tax payable is a type of account in the current liabilities section of a company's balance sheet comprised of taxes that must be paid to the government within one year. Income tax payable is calculated according to the prevailing tax law in the company's home country. The taxes are calculated on the company's net income according to its corporate tax rate; if a company is due to receive a tax benefit from its revenue agency, the amount of income tax payable will decrease."
+    },
+    {
+        "tag": "currentemployeebenefitliabilities",
+        "name": "Current Employee Benefit Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The current employee benefits liability is the amount to be paid to current or former employees in the coming year for benefits the employees have earned in prior periods."
+    },
+    {
+        "tag": "customerandotherreceivables",
+        "name": "Customer and Other Receivables",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Customer and other receivables are amounts due to the bank from customers such as fees and dues that are owed to the bank."
+    },
+    {
+        "tag": "customerdeposits",
+        "name": "Customer Deposits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The interest rate paid by financial institutions to deposit account holders. Deposit accounts include certificates of deposit, savings accounts and self-directed deposit retirement accounts."
+    },
+    {
+        "tag": "deferredacquisitioncost",
+        "name": "Deferred Acquisition Cost",
+        "type": "Metric",
+        "units": "USD",
+        "description": "It describes the practice of deferring the cost of acquiring a new customer over the duration of the insurance contract. Insurance companies face large upfront costs incurred in issuing new business, such as commissions to sales agents, underwriting, bonus interest and other acquisition expenses."
+    },
+    {
+        "tag": "dividendspayable",
+        "name": "Dividends Payable",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A dividend is a distribution of a portion of a company's earnings, decided by the board of directors, to a class of its shareholders. Dividends can be issued as cash payments, as shares of stock, or other property"
+    },
+    {
+        "tag": "employeebenefitassets",
+        "name": "Employee Benefit Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Coverage earned by an employee on a pension plan, based on years of service with an employer. Accrued benefits may include vacation, sick or personal time off, or other related benefits. Employees who are laid off, retire or are fired must receive all unpaid accrued benefits."
+    },
+    {
+        "tag": "fedfundspurchased",
+        "name": "Federal Funds Purchased and Securities Sold",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Fed funds purchased are excess reserves sold into the federal funds market where excess deposits are lent to other banks in the federal funds market."
+    },
+    {
+        "tag": "fedfundssold",
+        "name": "Federal Funds Sold",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Federal funds sold are excess bank reserves lent in the federal funds market. When banks sell (lend) excess reserves in the fed funds market they acquire assets (fed funds sold) and lose a corresponding amount of reserves on their balance sheet. When banks borrow funds they gain reserves but they also gain a liability (fed funds purchased). These transactions are reversed when the borrowing bank returns the reserves to the selling bank."
+    },
+    {
+        "tag": "futurepolicybenefits",
+        "name": "Future Policy Benefits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Future policy benefits are the discounted sum of all future benefits paid out to customers who have bought insurance from the financial institution such as life insurance or other liability insurance where the firm is expected to pay out benefits to it's customers."
+    },
+    {
+        "tag": "goodwill",
+        "name": "Goodwill",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Goodwill is an intangible asset that arises as a result of the acquisition of one company by another for a premium value. The value of a company s brand name, solid customer base, good customer relations, good employee relations and any patents or proprietary technology represent goodwill. Goodwill is considered an intangible asset because it is not a physical asset like buildings or equipment. The goodwill account can be found in the assets portion of a company's balance sheet."
+    },
+    {
+        "tag": "grossppe",
+        "name": "Plant, Property & Equipment, gross",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Gross Property, plant and equipment (PP&E) is the total purchase price paid by the  company for assets that are vital to business operations but cannot be easily liquidated, and depending on the nature of a company's business, the total value of PP&E can range from very low to extremely high compared to total assets."
+    },
+    {
+        "tag": "intangibleassets",
+        "name": "Intangible Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An intangible asset is an asset that is not physical in nature. Corporate intellectual property, including items such as patents, trademarks, copyrights and business methodologies, are intangible assets, as are goodwill and brand recognition."
+    },
+    {
+        "tag": "interestbearingdeposits",
+        "name": "Interest Bearing Deposits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "a deposit of money with a financial institution that pays interest on the deposit"
+    },
+    {
+        "tag": "interestbearingdepositsatotherbanks",
+        "name": "Interest Bearing Deposits at Other Banks",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The interest bearing deposits at other banks include liquid amounts held at financial institutions where they generate interest income for the bank."
+    },
+    {
+        "tag": "loansandleases",
+        "name": "Loans and Leases",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Loans and leases are productive assets to the bank or financial institution in that they generate interest income for the bank and are held by the bank at fair value."
+    },
+    {
+        "tag": "loansheldforsale",
+        "name": "Loans Held for Sale",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Loans originated with the intent of selling in the secondary market are classified as held-for-sale. Loans held-for-sale are carried at the lower of aggregate cost, net of deferred fees, deferred origination costs and effects of hedge accounting, or fair value."
+    },
+    {
+        "tag": "longtermdebt",
+        "name": "Long-Term Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Long-term debt consists of loans and financial obligations lasting over one year. Long-term debt for a company would include any financing or leasing obligations that are to come due in a greater than 12-month period. Long-term debt also applies to governments: nations can also have long-term debt."
+    },
+    {
+        "tag": "longterminvestments",
+        "name": "Long-Term Investments",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A long-term investment is an account on the asset side of a company's balance sheet that represents the company's investments, including stocks, bonds, real estate and cash, that it intends to hold for more than a year. The long-term investment account differs largely from the short-term investment account in that the short-term investments will most likely be sold, whereas the long-term investments may never be sold."
+    },
+    {
+        "tag": "mortgageservicingrights",
+        "name": "Mortgage Servicing Rights",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Mortgage servicing rights (MSR) refer to a contractual agreement where the right, or rights, to service an existing mortgage are sold by the original lender to another party who specializes in the various functions of servicing mortgages."
+    },
+    {
+        "tag": "netinventory",
+        "name": "Inventories, net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Inventory is the raw materials, work-in-process products and finished goods that are considered to be the portion of a business's assets that are ready or will be ready for sale. Inventory represents one of the most important assets of a business because the turnover of inventory represents one of the primary sources of revenue generation and subsequent earnings for the company's shareholders."
+    },
+    {
+        "tag": "netloansandleases",
+        "name": "Loans and Leases, Net of Allowance",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net loans and leases is the net of productive loans and leases and the expected loss the bank expects to realize on their profiling"
+    },
+    {
+        "tag": "netppe",
+        "name": "Plant, Property, & Equipment, net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Property, plant and equipment (PP&E) is a company asset that is vital to business operations but cannot be easily liquidated, and depending on the nature of a company's business.  The net PP&E accounts for the total accumulated depreciation to reflect a value of the assets to decline over their useful life."
+    },
+    {
+        "tag": "netpremisesandequipment",
+        "name": "Premises and Equipment, Net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net premise and equipment are the productive real assets of the bank or financial institution such as offices and building, equipment an furniture.  In addition, it also includes all productive real estate held by REITs and assets of financial institutions."
+    },
+    {
+        "tag": "noncontrollinginterests",
+        "name": "Noncontrolling Interest",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A non-controlling interest (NCI) is an ownership stake in a corporation, with the investors owning a minority interest and having less influence over how the company is managed. The majority of investor positions are deemed to be NCI, because the ownership stake is so insignificant relative to the total number of outstanding shares. For smaller companies, any ownership position that holds less than 50% of the outstanding voting shares is deemed to be an NCI."
+    },
+    {
+        "tag": "noncurrentdeferredrevenue",
+        "name": "Noncurrent Deferred Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Deferred revenue, or unearned revenue, refers to advance payments for products or services that are to be delivered in the future. The recipient of such prepayment records unearned revenue as a liability on a balance sheet, because it refers to revenue that has not yet been earned, but represents products or services that are owed to a customer. As the product or service is delivered over time, it is recognized as revenue on the income statement."
+    },
+    {
+        "tag": "noncurrentdeferredtaxassets",
+        "name": "Noncurrent Deferred & Refundable Income Taxes",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Tax refunds are a return of excess amounts of income tax that a taxpayer has paid to the state or federal government throughout the past year."
+    },
+    {
+        "tag": "noncurrentdeferredtaxliabilities",
+        "name": "Noncurrent Deferred & Payable Income Tax Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Noncurrent Income tax payable is a type of account in the noncurrent liabilities section of a company's balance sheet comprised of taxes that must be paid to the government later than one year. Income tax payable is calculated according to the prevailing tax law in the company's home country. The taxes are calculated on the company's net income according to its corporate tax rate; if a company is due to receive a tax benefit from its revenue agency, the amount of income tax payable will decrease."
+    },
+    {
+        "tag": "noncurrentemployeebenefitliabilities",
+        "name": "Noncurrent Employee Benefit Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The noncurrent employee benefits liability is the amount to be paid to current or former employees in greater than one year for benefits the employees have earned in prior periods."
+    },
+    {
+        "tag": "noncurrentnotereceivables",
+        "name": "Noncurrent Note & Lease Receivables",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Receivables is an asset designation applicable to all debts, unsettled transactions or other monetary obligations owed to a company by its debtors or customers. Receivables are recorded by a company's accountants and reported on the balance sheet, and they include all debts owed to the company, even if the debts are not currently due. Long-term receivables, which do not come due for a significant length of time, are recorded as long-term assets on the balance sheet; most short-term receivables are considered part of a company's current assets."
+    },
+    {
+        "tag": "noninterestbearingdeposits",
+        "name": "Non-Interest Bearing Deposits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The term \"noninterest-bearing transaction account\" includes a traditional checking account or demand deposit account on which the insured depository institution pays no interest."
+    },
+    {
+        "tag": "notereceivable",
+        "name": "Note & Lease Receivable",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Receivables is an asset designation applicable to all debts, unsettled transactions or other monetary obligations owed to a company by its debtors or customers. Receivables are recorded by a company's accountants and reported on the balance sheet, and they include all debts owed to the company, even if the debts are not currently due. Long-term receivables, which do not come due for a significant length of time, are recorded as long-term assets on the balance sheet; most short-term receivables are considered part of a company's current assets."
+    },
+    {
+        "tag": "otherassets",
+        "name": "Other Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other current assets (OCA) is a category of a firm's assets that does not include cash, securities, receivables, inventory and prepaid assets, and can be convertible into cash within one business cycle, which is usually one year."
+    },
+    {
+        "tag": "othercurrentassets",
+        "name": "Other Current Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other current assets are all current assets of the business that do not fit into another category, but are operating in nature."
+    },
+    {
+        "tag": "othercurrentliabilities",
+        "name": "Other Current Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other current liabilities are all current liabilities of the business that do not fit into another category, but are operating in nature."
+    },
+    {
+        "tag": "othercurrentnonoperatingassets",
+        "name": "Other Current Nonoperating Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other current nonoperating assets are all current assets of the business that do not fit into another category and are nonoperating in nature"
+    },
+    {
+        "tag": "othercurrentnonoperatingliabilities",
+        "name": "Other Current Nonoperating Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other current nonoperating liabilities are all current liabilities of the business that do not fit into another category and are nonoperating in nature"
+    },
+    {
+        "tag": "otherequity",
+        "name": "Other Equity Adjustments",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other equity represents all other equity claims and adjustments such as warrants, stock options and more."
+    },
+    {
+        "tag": "otherlongtermliabilities",
+        "name": "Other Long-Term Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other long-term liabilities are a balance sheet item that lumps together obligations not due within 12 months. They are part of total liabilities, and the components of \"other\" long-term liabilities are deemed by the company to be not important enough to warrant identification of each amount individually on the balance sheet."
+    },
+    {
+        "tag": "othernoncurrentassets",
+        "name": "Other Noncurrent Operating Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other non current assets are all non current assets of the business that do not fit into another category, but are operating in nature."
+    },
+    {
+        "tag": "othernoncurrentliabilities",
+        "name": "Other Noncurrent Operating Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other noncurrent liabilities are all noncurrent liabilities of the business that do not fit into another category, but are operating in nature."
+    },
+    {
+        "tag": "othernoncurrentnonoperatingassets",
+        "name": "Other Noncurrent Nonoperating Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other nom current nonoperating assets are all nom current assets of the business that do not fit into another category and are nonoperating in nature"
+    },
+    {
+        "tag": "othernoncurrentnonoperatingliabilities",
+        "name": "Other Noncurrent Nonoperating Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other noncurrent nonoperating liabilities are all noncurrent liabilities of the business that do not fit into another category and are nonoperating in nature"
+    },
+    {
+        "tag": "othershorttermpayables",
+        "name": "Other Short-Term Payables",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other short term payables are liabilities of the bank due to other parties of the firm."
+    },
+    {
+        "tag": "othertaxespayable",
+        "name": "Other Taxes Payable",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other taxes payable are any non income tax related tax amount that is due within the year.  this may include sales tax, excise tax and others."
+    },
+    {
+        "tag": "participatingpolicyholderequity",
+        "name": "Participating Policy Holder Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The participating policy holder equity is the total fair value of amounts earned by customers due to various insurance and investments where the customer owns the assets but are still held by the bank and could be due to customers depending on the financial arrangement."
+    },
+    {
+        "tag": "policyholderfunds",
+        "name": "Policy Holder Funds",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Policyholders' funds represent customer deposits plus interest credited at contract rates. We control interest rate risk by investing in quality assets which have an aggregate duration that closely matches the expected duration of the liabilities."
+    },
+    {
+        "tag": "prepaidexpenses",
+        "name": "Prepaid Expenses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A prepaid expense is a type of asset that arises on a balance sheet as a result of business making payments for goods and services to be received in the near future. While prepaid expenses are initially recorded as assets, their value is expensed over time as the benefit is received onto the income statement, because unlike conventional expenses, the business will receive something of value in the near future."
+    },
+    {
+        "tag": "redeemablenoncontrollinginterest",
+        "name": "Redeemable Noncontrolling Interest",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A redeemable non-controlling interest (NCI) is an ownership stake in a corporation, with the investors owning a minority interest and having less influence over how the company is managed. The majority of investor positions are deemed to be NCI, because the ownership stake is so insignificant relative to the total number of outstanding shares. For smaller companies, any ownership position that holds less than 50% of the outstanding voting shares is deemed to be an NCI.  Redeemable Temporary NCI reflects amounts that will be redeemed into another equity type within one year."
+    },
+    {
+        "tag": "restrictedcash",
+        "name": "Restricted Cash",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Restricted cash, in contrast to cash freely available for a company to spend or invest, refers to money that is held for a specific purpose and therefore not available to the company for immediate or general business use. Restricted cash appears as a separate item from the cash and equivalents listing on a company's balance sheet or other financial statement, and the reason for the cash being restricted is usually disclosed in the accompanying notes to financial statements. Cash is restricted for a number of possible reasons, such as equipment purchases, other capital investments or loan repayment."
+    },
+    {
+        "tag": "retainedearnings",
+        "name": "Retained Earnings",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Retained earnings refer to the percentage of net earnings not paid out as dividends, but retained by the company to be reinvested in its core business, or to pay debt. It is recorded under shareholders' equity on the balance sheet. The formula calculates retained earnings by adding net income to, or subtracting any net losses from, beginning retained earnings, and subtracting any dividends paid to shareholders."
+    },
+    {
+        "tag": "separateaccountbusinessassets",
+        "name": "Separate Account Business Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The separate account business assets are segregated assets that are held by the bank for clients due to the requirements of the policy."
+    },
+    {
+        "tag": "separateaccountbusinessliabilities",
+        "name": "Separate Account Business Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The separate account business liabilities are amounts due to customers whose assets are segregated from the firm their assets that are held by the bank for clients due to the requirements of the policy."
+    },
+    {
+        "tag": "shorttermdebt",
+        "name": "Short-Term Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Short-term debt is an account shown in the current liabilities portion of a company's balance sheet. This account is made up of any debt incurred by a company that is due within one year. The debt in this liabilities account is usually made up of short-term bank loans taken out by a company, among other types."
+    },
+    {
+        "tag": "shortterminvestments",
+        "name": "Short-Term Investments",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Short-term investments are part of the account in the current assets section of a company's balance sheet. This account contains any investments that a company has made that is expected to be converted into cash within one year. For the most part, these accounts contain stocks and bonds that can be liquidated fairly quickly."
+    },
+    {
+        "tag": "timedepositsplaced",
+        "name": "Time Deposits Placed and Other Short-Term Investments",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A time deposit is an interest-bearing bank deposit account that has a specified date of maturity, such as a savings account or certificate of deposit (CD). The funds in these accounts must be held for a fixed term and include the understanding that the depositor can make a withdrawal only by giving notice."
+    },
+    {
+        "tag": "totalassets",
+        "name": "Total Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total assets are the sum of all current and noncurrent assets that a company owns. They are reported on the company balance sheet. The total asset figure is based on the purchase price of the listed assets, and not the fair market value."
+    },
+    {
+        "tag": "totalcommonequity",
+        "name": "Total Common Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Common Equity is the sum of all common equity line items."
+    },
+    {
+        "tag": "totalcurrentassets",
+        "name": "Total Current Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Current assets are balance sheet accounts that represent the value of all assets that can reasonably expect to be converted into cash within one year. Current assets include cash and cash equivalents, accounts receivable, inventory, marketable securities, prepaid expenses and other liquid assets that can be readily converted to cash."
+    },
+    {
+        "tag": "totalcurrentliabilities",
+        "name": "Total Current Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total current liabilities is the sum of all liabilities of the company due in less than 1 year."
+    },
+    {
+        "tag": "totalequity",
+        "name": "Total Preferred & Common Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total Equity is the sum of common equity plus preferred equity."
+    },
+    {
+        "tag": "totalequityandnoncontrollinginterests",
+        "name": "Total Equity & Noncontrolling Interests",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total equity and non controlling interests are the sum of preferred stock, common equity and non controlling interest."
+    },
+    {
+        "tag": "totalliabilities",
+        "name": "Total Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total liabilities are the total amounts due to all parties to the company including vendors, employees, bondholders, lenders and more."
+    },
+    {
+        "tag": "totalliabilitiesandequity",
+        "name": "Total Liabilities & Shareholders' Equity",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total liabilities and equity is the summation line item representing the sum of claims on the assets of the company by equity holders and those who the company owes."
+    },
+    {
+        "tag": "totalnoncurrentassets",
+        "name": "Total Noncurrent Assets",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Noncurrent assets are company long-term investments where the full value will not be realized within the accounting year. Examples of noncurrent assets include investments in other companies, intangible assets such as goodwill, brand recognition and intellectual property, and property, plant and equipment. Noncurrent assets appear on the company's balance sheet."
+    },
+    {
+        "tag": "totalnoncurrentliabilities",
+        "name": "Total Noncurrent Liabilities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total noncurrent liabilities is the sum of all liabilities of the company due in greater than 1 year."
+    },
+    {
+        "tag": "totalpreferredequity",
+        "name": "Preferred Stock",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A preferred stock is a class of ownership in a corporation that has a higher claim on its assets and earnings than common stock. Preferred shares generally have a dividend that must be paid out before dividends to common shareholders, and the shares usually do not carry voting rights."
+    },
+    {
+        "tag": "tradingaccountsecurities",
+        "name": "Trading Account Securities",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Trading account assets refer to a separate account managed by banks that buy (underwriting) U.S. government securities and other securities for their own trading account or for resale at a profit to other banks and to the public, rather than for investment in the bank's own investment portfolio. Trading assets are segregated from the investment portfolio. They are recorded separately when acquired until they are disposed of or sold, and are then recorded at the price in effect when these securities are purchased or sold. Trading assets held for other banks are marked to market (adjusted to current market value) while held by a bank."
+    },
+    {
+        "tag": "treasurystock",
+        "name": "Treasury Stock",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Treasury stock (treasury shares) are the portion of shares that a company keeps in its own treasury. Treasury stock may have come from a repurchase or buyback from shareholders, or it may have never been issued to the public in the first place. These shares don't pay dividends, have no voting rights and should not be included in shares outstanding calculations."
+    },
+    {
+        "tag": "unearnedpremiumscredit",
+        "name": "Unearned Premiums Liability",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Unearned premium is the premium corresponding to the time period remaining on an insurance policy. Unearned premiums are proportionate to the unexpired portion of the insurance and appear as a liability on the insurer's balance sheet, since they would be paid back upon cancellation of the policy."
+    },
+    {
+        "tag": "unearnedpremiumsdebit",
+        "name": "Unearned Premiums Asset",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Unearned premium is the premium corresponding to the time period remaining on an insurance policy. Unearned premiums are proportionate to the unexpired portion of the insurance and appear as a liability on the insurer's balance sheet, since they would be paid back upon cancellation of the policy."
+    }
+]

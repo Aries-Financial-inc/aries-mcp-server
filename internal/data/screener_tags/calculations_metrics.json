@@ -1,0 +1,785 @@
+[
+    {
+        "tag": "altmanzscore",
+        "name": "Altman Z-Score",
+        "type": "Solvency",
+        "units": "Float",
+        "description": "The Altman Z-score is the output of a credit-strength test that gauges a publicly traded manufacturing company's likelihood of bankruptcy. The Altman Z-score is based on five financial ratios that can be calculated from data found on a company's annual 10K report. It uses profitability, leverage, liquidity, solvency and activity to predict whether a company has a high degree of probability of being insolvent. A score below 1.8 means the company is probably headed for bankruptcy, while companies with scores above 3 are not likely to go bankrupt. Investors can use Altman Z-scores to determine whether they should buy or sell a particular stock if they're concerned about the underlying company's financial strength. Investors may consider purchasing a stock if its Altman Z-Score value is closer to 3 and selling or shorting a stock if the value is closer to 1.8."
+    },
+    {
+        "tag": "augmentedpayoutratio",
+        "name": "Augmented Payout Ratio",
+        "type": "Effectiveness",
+        "units": "Percentage"
+    },
+    {
+        "tag": "bookvaluepershare",
+        "name": "Book Value per Share",
+        "type": "Metric",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "capex",
+        "name": "Capital Expenditures",
+        "type": "Metric",
+        "units": "USD"
+    },
+    {
+        "tag": "commontocap",
+        "name": "Common Equity to Total Capital",
+        "type": "Capital Structure",
+        "units": "Percentage"
+    },
+    {
+        "tag": "compoundleveragefactor",
+        "name": "Compound Leverage Factor",
+        "type": "Leverage",
+        "units": "Float"
+    },
+    {
+        "tag": "costofrevtorevenue",
+        "name": "Cost of Revenue to Revenue",
+        "type": "Profitability",
+        "units": "Percentage"
+    },
+    {
+        "tag": "croic",
+        "name": "Cash Return on Invested Capital",
+        "type": "Effectiveness",
+        "units": "Percentage"
+    },
+    {
+        "tag": "currentratio",
+        "name": "Current Ratio",
+        "type": "Liquidity",
+        "units": "Float",
+        "description": "The current ratio is a liquidity ratio that measures a company's ability to pay short-term and long-term obligations. The current ratio is mainly used to give an idea of the company's ability to pay back its liabilities (debt and accounts payable) with its assets (cash, marketable securities, inventory, accounts receivable). As such, current ratio can be used to take a rough measurement of a companys financial health. The higher the current ratio, the more capable the company is of paying its obligations, as it has a larger proportion of asset value relative to the value of its liabilities."
+    },
+    {
+        "tag": "currentyearearningsyield",
+        "name": "Current Year Forecasted Earnings Yield",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "debt",
+        "name": "Total Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total debt shows a business's overall financial situation by subtracting the total value of a company's liabilities and debts from the total value of its cash, cash equivalents and other liquid assets. All the information necessary to determine a company's net debt can be found on its balance sheet."
+    },
+    {
+        "tag": "debttoebitda",
+        "name": "Debt to EBITDA",
+        "type": "Solvency",
+        "units": "Float",
+        "description": "Debt/EBITDA is a measure of a company's ability to pay off its incurred debt. The ratio gives the investor the approximate amount of time that would be needed to pay off all debt, ignoring the factors of interest, taxes, depreciation and amortization. Commonly used by credit rating agencies to assess a company's probability of defaulting on issued debt, a high Debt/EBITDA ratio suggests that a firm may not be able to service its debt in an appropriate manner and warrants a lowered credit rating."
+    },
+    {
+        "tag": "debttoequity",
+        "name": "Debt to Equity",
+        "type": "Leverage",
+        "units": "Float",
+        "description": "Debt/Equity Ratio is a debt ratio used to measure a company's financial leverage, calculated by dividing a companys total liabilities by its stockholders' equity. The D/E ratio indicates how much debt a company is using to finance its assets relative to the amount of value represented in shareholders equity."
+    },
+    {
+        "tag": "debttonopat",
+        "name": "Debt to NOPAT",
+        "type": "Solvency",
+        "units": "Float"
+    },
+    {
+        "tag": "debttototalcapital",
+        "name": "Debt to Total Capital",
+        "type": "Capital Structure",
+        "units": "Percentage",
+        "description": "The debt-to-capital ratio is a measurement of a company's financial leverage. The debt-to-capital ratio is calculated by taking the company's debt, including both short- and long-term liabilities and dividing it by the total capital. Total capital is all debt plus shareholders' equity, which may include items such as common stock, preferred stock and minority interest."
+    },
+    {
+        "tag": "depreciationandamortization",
+        "name": "Total Depreciation and Amortization",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Depreciation and amortization (D&A) are noncash expenses used in accrual accounting. Depreciation is a means of allocating the cost of a material asset over its useful life. Amortization is the deduction of capital expenses over a specified time period, typically the life of an asset."
+    },
+    {
+        "tag": "dfcfnwc",
+        "name": "Debt-free, Cash-free Net Working Capital",
+        "type": "Metric",
+        "units": "USD"
+    },
+    {
+        "tag": "dfcfnwctorev",
+        "name": "Debt-free, Cash-free Net Working Capital to Revenue",
+        "type": "Liquidity",
+        "units": "Percentage"
+    },
+    {
+        "tag": "dfnwc",
+        "name": "Debt-free Net Working Capital",
+        "type": "Metric",
+        "units": "USD"
+    },
+    {
+        "tag": "dfnwctorev",
+        "name": "Debt-free Net Working Capital to Revenue",
+        "type": "Liquidity",
+        "units": "Percentage"
+    },
+    {
+        "tag": "dividendyield",
+        "name": "Dividend Yield",
+        "type": "Valuation",
+        "units": "Percentage",
+        "description": "A financial ratio that indicates how much a company pays out in dividends each year relative to its share price. Dividend yield is represented as a percentage and can be calculated by dividing the dollar value of dividends paid in a given year per share of stock held by the dollar value of one share of stock."
+    },
+    {
+        "tag": "divpayoutratio",
+        "name": "Dividend Payout Ratio",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "The dividend payout ratio provides an indication of how much money a company is returning to shareholders, versus how much money it is keeping on hand to reinvest in growth, pay off debt or add to cash reserves. This latter portion is known as retained earnings."
+    },
+    {
+        "tag": "earningsyield",
+        "name": "Earnings Yield",
+        "type": "Valuation",
+        "units": "Percentage",
+        "description": "Earnings yield are the earnings per share for the most recent 12-month period divided by the current market price per share. The earnings yield (which is the inverse of the P/E ratio) shows the percentage of each dollar invested in the stock that was earned by the company. The earnings yield is used by many investment managers to determine optimal asset allocations."
+    },
+    {
+        "tag": "ebit",
+        "name": "Earnings before Interest and Taxes",
+        "type": "Metric",
+        "units": "USD",
+        "description": "EBIT measures the profit a company generates from its operations, making it synonymous with \"operating profit.\" By ignoring tax and interest expenses, it focuses solely on a company's ability to generate earnings from operations, ignoring variables such as the tax burden and capital structure. This focus makes EBIT an especially useful metric for certain applications."
+    },
+    {
+        "tag": "ebitda",
+        "name": "Earnings before Interest, Taxes, Depreciation and Amortization",
+        "type": "Metric",
+        "units": "USD",
+        "description": "EBITDA stands for earnings before interest, taxes, depreciation and amortization. EBITDA is one indicator of a company's financial performance and is used as a proxy for the earning potential of a business, although doing so has its drawbacks. Further, EBITDA strips out the cost of debt capital and its tax effects by adding back interest and taxes to earnings."
+    },
+    {
+        "tag": "ebitdagrowth",
+        "name": "EBITDA Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ebitdamargin",
+        "name": "EBITDA Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "EBITDA margin is a measurement of a company's operating profitability as a percentage of its total revenue. EBITDA margin can provide an investor, business owner or financial professional with a clear view of a company's operating profitability and cash flow."
+    },
+    {
+        "tag": "ebitdaqoqgrowth",
+        "name": "EBITDA Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ebitgrowth",
+        "name": "EBIT Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ebitlesscapextointerestex",
+        "name": "EBIT Less CapEx to Interest Expense",
+        "type": "Coverage",
+        "units": "Float"
+    },
+    {
+        "tag": "ebitmargin",
+        "name": "EBIT Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "EBIT Margin is the ratio of Earnings before Interest and Taxes to net revenue - earned. It is a measure of a company's profitability on sales over a specific time period. Interpretation- This indicator gives information on a company's earnings ability."
+    },
+    {
+        "tag": "ebitqoqgrowth",
+        "name": "EBIT Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ebittointerestex",
+        "name": "EBIT to Interest Expense",
+        "type": "Coverage",
+        "units": "Float",
+        "description": "EBIT to Interest Expense is a measurement of how much a company is earning (EBIT) over its interest payments or how easily a company can pay interest on outstanding debt. A ratio of three means that a company is making three times its interest payment expense."
+    },
+    {
+        "tag": "efftaxrate",
+        "name": "Effective Tax Rate",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "The effective tax rate is the average rate at which a corporation is taxed. The effective tax rate for a corporation is the average rate at which its pre-tax profits are taxed."
+    },
+    {
+        "tag": "enterprisevalue",
+        "name": "Enterprise Value",
+        "type": "Valuation",
+        "units": "USD",
+        "description": "Enterprise Value, or EV for short, is a measure of a company's total value, often used as a more comprehensive alternative to equity market capitalization. The market capitalization of a company is simply its share price multiplied by the number of shares a company has outstanding."
+    },
+    {
+        "tag": "epsgrowth",
+        "name": "EPS Growth",
+        "type": "Growth",
+        "units": "Percentage",
+        "description": "Earnings-per-share growth gives a good picture of the rate at which a company has grown its profitability per unit of equity. This figure represents the annualized rate of net-income-per-share growth over the trailing one-year period for the stocks held by a fund."
+    },
+    {
+        "tag": "epsqoqgrowth",
+        "name": "EPS Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "evtocurrentyearrevenue",
+        "name": "Enterprise Value to Current Year Forecasted Revenue",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "evtoebit",
+        "name": "Enterprise Value to EBIT",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "EV/EBIT is often used by analysts to quickly look at a company's valuation multiples. All things being equal, the lower this ratio is, the better."
+    },
+    {
+        "tag": "evtoebitda",
+        "name": "Enterprise Value to EBITDA",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "This popular metric is widely used as a valuation tool, allowing investors to compare the value of a company, debt included, to the companys cash earnings less noncash expenses. It is ideal for analysts and potential investors looking to compare companies within the same industry. Typically, EV/EBITDA values below 10 are seen as healthy, but comparison of relative values among firms operating in the same industry is a good way for investors to determine companies with the healthiest EV/EBITDA within a specific sector."
+    },
+    {
+        "tag": "evtofcff",
+        "name": "Enterprise Value to Free Cash Flow",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "evtoinvestedcapital",
+        "name": "Enterprise Value to Invested Capital",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "evtonextyearrevenue",
+        "name": "Enterprise Value to Next Year Forecasted Revenue",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "evtonopat",
+        "name": "Enterprise Value to NOPAT",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "evtoocf",
+        "name": "Enterprise Value to Operating Cash Flow",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "Enterprise value to Operating cash flow is the ratio of the entire economic value of a company to the cash it produces. This metric calculates the number of years it would take to buy the entire business if it was able to use all the company's operating cash flow to buy all the outstanding stock and pay off all the outstanding debt. In other words, how long does it take the company to pay for itself?"
+    },
+    {
+        "tag": "evtorevenue",
+        "name": "Enterprise Value to Revenue",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "The enterprise-value-to-revenue is a measure of the value of a stock that compares a company's enterprise value to its revenue. EV/Rev is one of several fundamental indicators that investors use to determine whether a stock is priced well. The EV/Rev multiple is also often used to determine a company's valuation in the case of a potential acquisition."
+    },
+    {
+        "tag": "fcffgrowth",
+        "name": "Free Cash Flow Firm Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "fcffqoqgrowth",
+        "name": "Free Cash Flow Firm Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "fcfftointerestex",
+        "name": "Free Cash Flow to Firm to Interest Expense",
+        "type": "Coverage",
+        "units": "Float"
+    },
+    {
+        "tag": "finleverage",
+        "name": "Financial Leverage",
+        "type": "Leverage",
+        "units": "Float",
+        "description": "Financial leverage can be defined as the degree to which a company uses fixed-income securities, such as debt and preferred equity. With a high degree of financial leverage come high interest payments. As a result, the bottom-line earnings per share is negatively affected by interest payments. As interest payments increase as a result of increased financial leverage, EPS is driven lower."
+    },
+    {
+        "tag": "freecashflow",
+        "name": "Free Cash Flow to Firm",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Free cash flow for the firm (FCFF) is a measure of financial performance that expresses the net amount of cash that is generated for a firm after expenses, taxes and changes in net working capital and investments are deducted. FCFF is essentially a measurement of a company's profitability after all expenses and reinvestments. It's one of the many benchmarks used to compare and analyze financial health."
+    },
+    {
+        "tag": "grossmargin",
+        "name": "Gross Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "The gross margin represents the percent of total sales revenue that the company retains after incurring the direct costs associated with producing the goods and services it sells. The higher the percentage, the more the company retains on each dollar of sales, to service its other costs and debt obligations."
+    },
+    {
+        "tag": "interestburdenpct",
+        "name": "Interest Burden Percent",
+        "type": "Profitability",
+        "units": "Percentage"
+    },
+    {
+        "tag": "investedcapital",
+        "name": "Invested Capital",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Invested capital is the total amount of money raised by a company by issuing securities to shareholders and bondholders, and invested capital is calculated by adding the total debt and capital lease obligations to the amount of equity issued to investors."
+    },
+    {
+        "tag": "investedcapitalgrowth",
+        "name": "Invested Capital Growth",
+        "type": "Growth",
+        "units": "Percentage",
+        "description": "Invested Capital growth is the increase in value of an asset or investment over time. Capital growth is measured on the basis of the current value of the asset or investment, in relation to the amount originally invested in it. Capital growth is one of the most fundamental investment objectives for investors. It generally connotes a higher appetite for risk as opposed to an income objective, which may denote lower risk tolerance."
+    },
+    {
+        "tag": "investedcapitalincreasedecrease",
+        "name": "Increase / (Decrease) in Invested Capital",
+        "type": "Metric",
+        "units": "USD"
+    },
+    {
+        "tag": "investedcapitalqoqgrowth",
+        "name": "Invested Capital Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "leverageratio",
+        "name": "Leverage Ratio",
+        "type": "Leverage",
+        "units": "Float",
+        "description": "Companies rely on a mixture of owners' equity and debt to finance their operations. A leverage ratio is any one of several financial measurements that look at how much capital comes in the form of debt (loans), or assesses the ability of a company to meet financial obligations."
+    },
+    {
+        "tag": "ltdebtandcapleases",
+        "name": "Total Long-Term Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Long-term debt consists of loans and financial obligations lasting over one year. Long-term debt for a company would include any financing or leasing obligations that are to come due in a greater than 12-month period. Long-term debt also applies to governments: nations can also have long-term debt."
+    },
+    {
+        "tag": "ltdebttocap",
+        "name": "Long-Term Debt to Total Capital",
+        "type": "Capital Structure",
+        "units": "Percentage",
+        "description": "The long-term debt to capitalization ratio is a ratio showing the financial leverage of a firm. A variation of the traditional debt-to-equity ratio, this value computes the proportion of a company's long-term debt compared to its available capital. By using this ratio, investors can identify the amount of leverage utilized by a specific company and compare it to others to help analyze the company's risk exposure as generally, companies that finance a greater portion of their capital via debt are considered riskier than those with lower leverage ratios."
+    },
+    {
+        "tag": "ltdebttoebitda",
+        "name": "Long-Term Debt to EBITDA",
+        "type": "Solvency",
+        "units": "Float",
+        "description": "A high ratio of Long-Term debt to EBITDA reveals a company thats deep in debt. It will have a lower credit rating and be forced to offer higher yields on bonds. Generally, a ratio of 4 or higher is considered too high, though the benchmarks of specific industries should be weighed, as well. Most companies have a ratio higher than 1 (equal amounts debt and EBITDA). Some have higher EBITDA than debt, resulting in a ratio thats less than 1. The Long-Term debt to EBITDA ratio does not include the risks of excess cash or capital expenditures on a companys finances, so it should be used with caution when evaluating a company."
+    },
+    {
+        "tag": "ltdebttoequity",
+        "name": "Long-Term Debt to Equity",
+        "type": "Leverage",
+        "units": "Float",
+        "description": "The ratio is calculated by taking the company's long-term debt and dividing it by the book value of common equity. The greater a company's leverage, the higher the ratio. Generally, companies with higher ratios are thought to be more risky."
+    },
+    {
+        "tag": "ltdebttonopat",
+        "name": "Long-Term Debt to NOPAT",
+        "type": "Solvency",
+        "units": "Float"
+    },
+    {
+        "tag": "marketcap",
+        "name": "Market Capitalization",
+        "type": "Valuation",
+        "units": "USD",
+        "description": "Market capitalization refers the total dollar market value of a company's outstanding shares. The investment community uses this figure to determine a company's size, as opposed to using sales or total asset figures."
+    },
+    {
+        "tag": "netdebt",
+        "name": "Net Debt",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net debt shows a business's overall financial situation by subtracting the total value of a company's liabilities and debts from the total value of its cash, cash equivalents and other liquid assets, a process called netting. All the information necessary to determine a company's net debt can be found on its balance sheet."
+    },
+    {
+        "tag": "netdebttoebitda",
+        "name": "Net Debt to EBITDA",
+        "type": "Solvency",
+        "units": "Float",
+        "description": "The net debt to earnings before interest depreciation and amortization (EBITDA) ratio is a measurement of leverage. The net debt to EBITDA ratio is a debt ratio that shows how many years it would take for a company to pay back its debt if net debt and EBITDA are held constant. If a company has more cash than debt, the ratio can be negative."
+    },
+    {
+        "tag": "netdebttonopat",
+        "name": "Net Debt to NOPAT",
+        "type": "Solvency",
+        "units": "Float"
+    },
+    {
+        "tag": "netincomegrowth",
+        "name": "Net Income Growth",
+        "type": "Growth",
+        "units": "Percentage",
+        "description": "This figure represents the annualized rate of net-income growth over the trailing one-year period for the stocks held by a fund.Net-income growth gives a good picture of the rate at which companies have grown their profits. All things being equal, stocks with higher net-income growth rates are generally more desirable than those with slower net-income growth rates."
+    },
+    {
+        "tag": "netincomeqoqgrowth",
+        "name": "Net Income Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "netnonopex",
+        "name": "Net Non-Operating Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A non-operating expense is an expense incurred by a business that's unrelated to its core operations. The most common types of non-operating expenses relate to depreciation, amortization, interest charges or other costs of borrowing."
+    },
+    {
+        "tag": "netnonopobligations",
+        "name": "Net Non-Operating Obligations",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A non-operating expense is an expense incurred by a business that's unrelated to its core operations. The most common types of non-operating expenses relate to depreciation, amortization, interest charges or other costs of borrowing."
+    },
+    {
+        "tag": "nextyearearningsyield",
+        "name": "Next Year Forecasted Earnings Yield",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "nnep",
+        "name": "Net Non-Operating Expense Percent",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "A non-operating expense is an expense incurred by a business that's unrelated to its core operations. The most common types of non-operating expenses relate to depreciation, amortization, interest charges or other costs of borrowing. Accountants sometimes remove non-operating expenses or non-operating revenues in order to examine the performance of the business, ignoring effects of financing or other irrelevant issues."
+    },
+    {
+        "tag": "noncontrolinttocap",
+        "name": "Noncontrolling Interests to Total Capital",
+        "type": "Capital Structure",
+        "units": "Percentage"
+    },
+    {
+        "tag": "noncontrollinginterestsharingratio",
+        "name": "Noncontrolling Interest Sharing Ratio",
+        "type": "Effectiveness",
+        "units": "Percentage"
+    },
+    {
+        "tag": "nopat",
+        "name": "Net Operating Profit After Tax",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net operating profit after tax (NOPAT) is a company's potential cash earnings if its capitalization were unleveraged  that is, if it had no debt. NOPAT is a more accurate look at operating efficiency for leveraged companies, and it does not include the tax savings many companies get because of existing debt."
+    },
+    {
+        "tag": "nopatgrowth",
+        "name": "NOPAT Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "nopatlesscapextointex",
+        "name": "NOPAT Less CapEx to Interest Expense",
+        "type": "Coverage",
+        "units": "Float"
+    },
+    {
+        "tag": "nopatmargin",
+        "name": "NOPAT Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "This profitability ratio shows a companies ability to generate after-tax operating profit for every dollar of sales made."
+    },
+    {
+        "tag": "nopatqoqgrowth",
+        "name": "NOPAT Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "nopattointerestex",
+        "name": "NOPAT to Interest Expense",
+        "type": "Coverage",
+        "units": "Float"
+    },
+    {
+        "tag": "normalizednopat",
+        "name": "Normalized Net Operating Profit After Tax",
+        "type": "Metric",
+        "units": "USD"
+    },
+    {
+        "tag": "normalizednopatmargin",
+        "name": "Normalized NOPAT Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "Normalized Net Operating Profit after Tax Margin are adjusted to remove the effects of seasonality, revenue and expenses that are unusual or one-time influences."
+    },
+    {
+        "tag": "nwc",
+        "name": "Net Working Capital",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Working capital, also known as net working capital, is the difference between a company’s current assets, like cash, accounts receivable (customers’ unpaid bills) and inventories of raw materials and finished goods, and its current liabilities, like accounts payable."
+    },
+    {
+        "tag": "nwctorev",
+        "name": "Net Working Capital to Revenue",
+        "type": "Liquidity",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ocfgrowth",
+        "name": "Operating Cash Flow Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ocflesscapextointerestex",
+        "name": "Operating Cash Flow Less CapEx to Interest Expense",
+        "type": "Coverage",
+        "units": "Float"
+    },
+    {
+        "tag": "ocfqoqgrowth",
+        "name": "Operating Cash Flow Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage"
+    },
+    {
+        "tag": "ocftocapex",
+        "name": "Operating Cash Flow to CapEx",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "Operating Cash flow to capital expenditures is a ratio that measures a company's ability to acquire long-term assets using free cash flow. The Operating cash flow to capital expenditures ratio will often fluctuate as businesses go through cycles of large and small capital expenditures. A higher ratio is indicative of a company with sufficient capital to fund operations."
+    },
+    {
+        "tag": "ocftointerestex",
+        "name": "Operating Cash Flow to Interest Expense",
+        "type": "Coverage",
+        "units": "Float"
+    },
+    {
+        "tag": "operatingmargin",
+        "name": "Operating Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "Operating margin is a margin ratio used to measure a company's pricing strategy and operating efficiency. Operating margin is a measurement of what proportion of a company's revenue is left over after paying for variable costs of production such as wages, raw materials, etc."
+    },
+    {
+        "tag": "opextorevenue",
+        "name": "Operating Expenses to Revenue",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "Operating Expenses to Revenue is a measure of what it costs to operate a piece of property compared to the income that the property brings in. The measure is very common in real estate analysis, whereby analysts are measuring the costs to operate a piece of property versus the income it generates.An investor should look for red flags such as higher maintenance expenses, operating income or utilities that may deter him from purchasing a specific property."
+    },
+    {
+        "tag": "oroa",
+        "name": "Operating Return on Assets",
+        "type": "Effectiveness",
+        "units": "Percentage"
+    },
+    {
+        "tag": "preferredtocap",
+        "name": "Preferred Equity to Total Capital",
+        "type": "Capital Structure",
+        "units": "Percentage"
+    },
+    {
+        "tag": "pretaxincomemargin",
+        "name": "Pre Tax Income Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "Pretax profit margin is a company's earnings before tax as a percentage of total sales or revenues. The higher the pretax profit margin, the more profitable the company. The trend of the pretax profit margin is as important as the figure itself, since it provides an indication of which way the company's profitability is headed."
+    },
+    {
+        "tag": "pricetobook",
+        "name": "Price to Book Value",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "The price-to-book ratio (P/B Ratio) is a ratio used to compare a stock's market value to its book value. A lower P/B ratio could mean that the stock is undervalued. However, it could also mean that something is fundamentally wrong with the company. As with most ratios, be aware that this varies by industry. This ratio also gives some idea of whether you're paying too much for what would be left if the company went bankrupt immediately."
+    },
+    {
+        "tag": "pricetocurrentyearearnings",
+        "name": "Price to Current Year Forecasted Earnings",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "pricetocurrentyearrevenue",
+        "name": "Price to Current Year Forecasted Revenue",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "pricetoearnings",
+        "name": "Price to Earnings",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "The price-earnings ratio (P/E Ratio) is the ratio for valuing a company that measures its current share price relative to its per-share earnings. The price-earnings ratio indicates the dollar amount an investor can expect to invest in a company in order to receive one dollar of that companys earnings. This is why the P/E is sometimes referred to as the multiple because it shows how much investors are willing to pay per dollar of earnings."
+    },
+    {
+        "tag": "pricetonextyearearnings",
+        "name": "Price to Next Year Forecasted Earnings",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "pricetonextyearrevenue",
+        "name": "Price to Next Year Forecasted Revenue",
+        "type": "Valuation",
+        "units": "Multiple"
+    },
+    {
+        "tag": "pricetorevenue",
+        "name": "Price to Revenue",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "A valuation ratio that compares a companys stock price to its revenues. The price-to-revenue ratio is an indicator of the value placed on each dollar of a companys revenues. It can be calculated either by dividing the companys market capitalization by its total sales over a 12-month period, or on a per-share basis by dividing the stock price by sales per share for a 12-month period. Like all ratios, the price-to-sales ratio is most relevant when used to compare companies in the same sector. A low ratio may indicate possible undervaluation, while a ratio that is significantly above the average may suggest overvaluation."
+    },
+    {
+        "tag": "pricetotangiblebook",
+        "name": "Price to Tangible Book Value",
+        "type": "Valuation",
+        "units": "Multiple",
+        "description": "The price to tangible book value (PTBV) is a valuation ratio expressing the price of a security compared to its hard, or tangible, book value as reported in the company's balance sheet. A stock's tangible book value per share represents the amount of money an investor would receive for each share if a company were to cease operations and liquidate all of its assets at the value recorded on the company's accounting books."
+    },
+    {
+        "tag": "profitmargin",
+        "name": "Profit (Net Income) Margin",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "Profit margin is part of a category of profitability ratios and it measures how much out of every dollar of sales a company actually keeps in earnings."
+    },
+    {
+        "tag": "quickratio",
+        "name": "Quick Ratio",
+        "type": "Liquidity",
+        "units": "Float",
+        "description": "The quick ratio is an indicator of a companys short-term liquidity. The quick ratio measures a companys ability to meet its short-term obligations with its most liquid assets. The quick ratio is more conservative than the current ratio because it excludes inventories from current assets. The ratio derives its name presumably from the fact that assets such as cash and marketable securities are quick sources of cash."
+    },
+    {
+        "tag": "rdextorevenue",
+        "name": "R&D to Revenue",
+        "type": "Profitability",
+        "units": "Percentage",
+        "description": "The Research & Development (R&D) Expense to Revenue ratio measures the percentage of sales that is allocated to R&D expenditures. It is not as effective when looking at companies in different industries because different industries place different values on R&D. Technology companies and pharmaceutical companies are more likely to have high R&D ratios."
+    },
+    {
+        "tag": "revenuegrowth",
+        "name": "Revenue Growth",
+        "type": "Growth",
+        "units": "Percentage",
+        "description": "Revenue growth illustrates sales increases/decreases over time. It is used to measure how fast a business is expanding. More valuable than a snapshot of revenue, revenue growth helps investors identify trends in order to gauge revenue growth over time."
+    },
+    {
+        "tag": "revenueqoqgrowth",
+        "name": "Revenue Q/Q Growth",
+        "type": "Growth",
+        "units": "Percentage",
+        "description": "Quarterly revenue growth is an increase of a company's sales when compared to a previous quarter's revenue performance. The current quarter's sales figure can be compared on a year-over-year basis or sequentially. This helps to give analysts, investors and participants an idea of how much a company's sales are increasing over time."
+    },
+    {
+        "tag": "rnnoa",
+        "name": "Return on Net Non-Operating Assets",
+        "type": "Effectiveness",
+        "units": "Percentage"
+    },
+    {
+        "tag": "roa",
+        "name": "Return on Assets",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "Return on assets (ROA) is an indicator of how profitable a company is relative to its total assets. ROA gives an idea as to how efficient management is at using its assets to generate earnings. ROA tells you what earnings were generated from invested capital (assets). ROA for public companies can vary substantially and will be highly dependent on the industry. This is why when using ROA as a comparative measure, it is best to compare it against a company's previous ROA numbers or the ROA of a similar company."
+    },
+    {
+        "tag": "roce",
+        "name": "Return on Common Equity",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "Return on common equity is a measure of how well a company uses its investment dollars to generate profits. It tells common stock investors how effectively their capital is being reinvested. A company with high return on equity (ROE) is more successful in generating cash internally. Investors are always looking for companies with high and growing returns on common equity. However, not all high ROE companies make good investments. The better benchmark is to compare a companys return on common equity with its industry average. The higher the ratio, the better the company."
+    },
+    {
+        "tag": "roe",
+        "name": "Return on Equity",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "Return on equity (ROE) is the amount of net income returned as a percentage of shareholders equity. Return on equity measures a corporation's profitability by revealing how much profit a company generates with the money shareholders have invested. The ROE is useful for comparing the profitability of a company to that of other firms in the same industry."
+    },
+    {
+        "tag": "roe_simple",
+        "name": "Return on Equity (Simple)",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "Return on equity (ROE_SIMPLE) is the amount of net income returned as a                    percentage of total equity. Return on equity measures a corporation's profitability                    by revealing how much profit a company generates with the money shareholders have                    invested. The ROE is useful for comparing the profitability of a company to that                    of other firms in the same industry."
+    },
+    {
+        "tag": "roic",
+        "name": "Return on Invested Capital",
+        "type": "Effectiveness",
+        "units": "Percentage",
+        "description": "ROIC is used to assess a company's efficiency at allocating the capital under its control to profitable investments. Return on invested capital gives a sense of how well a company is using its money to generate returns. Comparing a company's return on capital (ROIC) with its weighted average cost of capital (WACC) reveals whether invested capital is being used effectively."
+    },
+    {
+        "tag": "roicnnepspread",
+        "name": "ROIC Less NNEP Spread",
+        "type": "Effectiveness",
+        "units": "Percentage"
+    },
+    {
+        "tag": "sgaextorevenue",
+        "name": "SG&A Expenses to Revenue",
+        "type": "Profitability",
+        "units": "Percentage"
+    },
+    {
+        "tag": "stdebttocap",
+        "name": "Short-Term Debt to Total Capital",
+        "type": "Capital Structure",
+        "units": "Percentage"
+    },
+    {
+        "tag": "tangbookvaluepershare",
+        "name": "Tangible Book Value per Share",
+        "type": "Metric",
+        "units": "USD per Share",
+        "description": "A tangible book value per share is a method of valuing a company on a per-share basis by measuring its equity after removing any intangible assets. It focuses solely on the value of an organizations tangible assets. Once the value of the tangible assets is determined, that amount is divided by the number of shares currently outstanding."
+    },
+    {
+        "tag": "taxburdenpct",
+        "name": "Tax Burden Percent",
+        "type": "Profitability",
+        "units": "Percentage"
+    },
+    {
+        "tag": "totalcapital",
+        "name": "Total Capital",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total capital usually refers to the sum of long-term debt and total shareholder equity; both of these items can be found on the company's balance sheet. This is one of the calculations that's traditionally used when determining a company's return on capital."
+    }
+]

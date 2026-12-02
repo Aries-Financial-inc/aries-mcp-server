@@ -1,0 +1,79 @@
+[
+    {
+        "tag": "dividend_frequency",
+        "name": "Dividend Frequency",
+        "type": "Dividend Record",
+        "units": "String",
+        "description": "The payment frequency of the announced dividend."
+    },
+    {
+        "tag": "dividend_status",
+        "name": "Dividend Status",
+        "type": "Dividend Record",
+        "units": "String",
+        "description": "The status of the dividend."
+    },
+    {
+        "tag": "forward_dividend_rate",
+        "name": "Forward Dividend Rate",
+        "type": "Dividend Record",
+        "units": "USD per Share",
+        "description": "The forward dividend rate is an estimation of a year's dividends. It is calculated by multiplying the dividend amount by the frequency of the dividend."
+    },
+    {
+        "tag": "forward_dividend_yield",
+        "name": "Forward Dividend Yield",
+        "type": "Dividend Record",
+        "units": "Percentage",
+        "description": "The forward dividend yield is an estimation of a year's dividends as a percentage of the stock price."
+    },
+    {
+        "tag": "last_adj_ex_dividend",
+        "name": "Last Adjusted Ex Dividend",
+        "type": "Dividend Record",
+        "units": "Float",
+        "description": "The amount of the dividend in the original currency specified by the Last Ex Dividend Currency."
+    },
+    {
+        "tag": "last_div_announce_date",
+        "name": "Last Dividend Announce Date",
+        "type": "Dividend Record",
+        "units": "Date",
+        "description": "The date the dividend was announced."
+    },
+    {
+        "tag": "last_div_pay_date",
+        "name": "Last Dividend Pay Date",
+        "type": "Dividend Record",
+        "units": "Date",
+        "description": "The date the dividend was paid."
+    },
+    {
+        "tag": "last_div_record_date",
+        "name": "Last Dividend Record Date",
+        "type": "Dividend Record",
+        "units": "Date",
+        "description": "The date before which holders-of-record will receive the dividend."
+    },
+    {
+        "tag": "last_ex_div_currency",
+        "name": "Last Ex Dividend Currency",
+        "type": "Dividend Record",
+        "units": "String",
+        "description": "The 3-digit currency code the dividend amount was reported in."
+    },
+    {
+        "tag": "last_ex_div_date",
+        "name": "Last Ex Dividend Date",
+        "type": "Dividend Record",
+        "units": "Date",
+        "description": "The ex-dividend date, which is the date a buyer of a stock would not be eligible to receive the next dividend payment. If a buyer purchases a stock on or after this date, the seller will be the one to receive the next dividend payment."
+    },
+    {
+        "tag": "last_ex_dividend",
+        "name": "Last Ex Dividend",
+        "type": "Dividend Record",
+        "units": "Float",
+        "description": "The amount of dividend in US dollars. If converted to USD, the exchange rate at the time of entry is used."
+    }
+]

@@ -1,0 +1,114 @@
+[
+    {
+        "tag": "conference_call_date",
+        "name": "Conference Call Date",
+        "type": "Earnings Record",
+        "units": "Date",
+        "description": "The date of the earnings conference call."
+    },
+    {
+        "tag": "conference_call_passcode",
+        "name": "Conference Call Passcode",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The passcode for the replay of the earnings conference call."
+    },
+    {
+        "tag": "conference_call_phone_number",
+        "name": "Conference Call Phone Number",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The publicly available phone number for the replay of the earnings conference call."
+    },
+    {
+        "tag": "conference_call_time",
+        "name": "Conference Call Time",
+        "type": "Earnings Record",
+        "units": "Time",
+        "description": "The published time of the earnings conference call."
+    },
+    {
+        "tag": "conference_call_url",
+        "name": "Conference Call URL",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The link for the earnings conference call recording."
+    },
+    {
+        "tag": "next_earnings_date",
+        "name": "Next Earnings Date",
+        "type": "Earnings Record",
+        "units": "Date",
+        "description": "The date of the next earnings announcement."
+    },
+    {
+        "tag": "next_earnings_quarter",
+        "name": "Next Earnings Quarter",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The next earnings quarter, which is the quarter that the next earnings announcement is in regards to."
+    },
+    {
+        "tag": "next_earnings_time_of_day",
+        "name": "Next Earnings Time of Day",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The time of day of the next earnings announcement."
+    },
+    {
+        "tag": "next_earnings_year",
+        "name": "Next Earnings Year",
+        "type": "Earnings Record",
+        "units": "Integer",
+        "description": "The fiscal year of the next earnings announcement which is associated with Next Earnings Date and Next Earnings Quarter."
+    },
+    {
+        "tag": "q1_earnings_date",
+        "name": "Q1 Earnings Date",
+        "type": "Earnings Record",
+        "units": "Date",
+        "description": "The earnings date for the first quarter."
+    },
+    {
+        "tag": "q2_earnings_date",
+        "name": "Q2 Earnings Date",
+        "type": "Earnings Record",
+        "units": "Date",
+        "description": "The earnings date for the second quarter."
+    },
+    {
+        "tag": "q3_earnings_date",
+        "name": "Q3 Earnings Date",
+        "type": "Earnings Record",
+        "units": "Date",
+        "description": "The earnings date for the third quarter."
+    },
+    {
+        "tag": "q4_earnings_date",
+        "name": "Q4 Earnings Date",
+        "type": "Earnings Record",
+        "units": "Date",
+        "description": "The earnings date for the fourth quarter."
+    },
+    {
+        "tag": "transcript_quarter",
+        "name": "Transcript Quarter",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The quarter of the year that the earnings transcript applies to."
+    },
+    {
+        "tag": "transcript_url",
+        "name": "Transcript URL",
+        "type": "Earnings Record",
+        "units": "String",
+        "description": "The link to the earnings release transcript."
+    },
+    {
+        "tag": "transcript_year",
+        "name": "Transcript Year",
+        "type": "Earnings Record",
+        "units": "Integer",
+        "description": "The year of the earnings transcript."
+    }
+]

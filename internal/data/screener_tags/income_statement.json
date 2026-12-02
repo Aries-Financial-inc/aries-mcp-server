@@ -1,0 +1,503 @@
+[
+    {
+        "tag": "amortizationexpense",
+        "name": "Amortization Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Amortization expense is the write-off of an intangible asset over its expected period of use, which reflects the consumption of the asset. This write-off results in the residual asset balance declining over time. The amount of this write-off appears in the income statement, usually within the \"depreciation and amortization\" line item."
+    },
+    {
+        "tag": "amortizationofdeferredpolicyacquisitioncosts",
+        "name": "Amortization of Deferred Policy Acquisition Costs",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Typically used in the insurance industry, this is when a company defers the sales costs that are associated with acquiring a new customer over the term of the insurance contract."
+    },
+    {
+        "tag": "basicdilutedeps",
+        "name": "Basic & Diluted Earnings per Share",
+        "type": "Metric",
+        "units": "USD per Share"
+    },
+    {
+        "tag": "basiceps",
+        "name": "Basic Earnings per Share",
+        "type": "Metric",
+        "units": "USD per Share",
+        "description": "Basic earnings per share is the amount of a company's profit or loss for a reporting period that is available to the shares of its common stock that are outstanding during the reporting period. It is a useful measure of performance for companies with simplified capital structures."
+    },
+    {
+        "tag": "capitalizedleaseobligationinterestexpense",
+        "name": "Capitalized Lease Obligations Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A capital lease is a contract entitling a renter to a temporary use of an asset, and such a lease has economic characteristics of asset ownership for accounting purposes. The capital lease requires a renter to add assets and liabilities associated with the lease if the rental contract meets specific requirements.  Throughout the life of the capitalized lease obligation, the rental payments are allocated to interest expense and depreciation or amortization expense, reflecting the implied debt obligation and the use of the asset over time."
+    },
+    {
+        "tag": "cashdividendspershare",
+        "name": "Cash Dividends to Common per Share",
+        "type": "Metric",
+        "units": "USD per Share",
+        "description": "Dividend per share (DPS) is the sum of declared dividends issued by a company for every ordinary share outstanding. Dividend per share (DPS) is the total dividends paid out by a business, including interim dividends, divided by the number of outstanding ordinary shares issued. A company's DPS is usually derived using the dividend paid in the most recent quarter, which is also used to calculate the dividend yield."
+    },
+    {
+        "tag": "currentandfuturebenefits",
+        "name": "Current and Future Benefits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Current and future benefits represent all amounts accrued for the current benefits due and what will become due in the future as the result of insurance written by the company."
+    },
+    {
+        "tag": "depletionexpense",
+        "name": "Depletion Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Depletion is used to allocate the cost of extracting natural resources from the Earth and is the actual physical depletion of a natural resource by a company."
+    },
+    {
+        "tag": "depositsinterestexpense",
+        "name": "Deposits Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Deposits interest expense includes all interest paid on deposits at the bank."
+    },
+    {
+        "tag": "depositsinterestincome",
+        "name": "Deposits and Money Market Investments Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The money market is where financial instruments with high liquidity and very short maturities are traded. It is used by participants as a means for borrowing and lending in the short term, with maturities that usually range from overnight to just under a year. Among the most common money market instruments are eurodollar deposits, negotiable certificates of deposit (CDs), bankers acceptances, U.S. Treasury bills, commercial paper, municipal notes, federal funds and repurchase agreements (repos)."
+    },
+    {
+        "tag": "depreciationexpense",
+        "name": "Depreciation Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Depreciation is an accounting method of allocating the cost of a tangible asset over its useful life. Businesses depreciate long-term assets for both tax and accounting purposes. For tax purposes, businesses can deduct the cost of the tangible assets they purchase as business expenses; however, businesses must depreciate these assets in accordance with IRS rules about how and when the deduction may be taken."
+    },
+    {
+        "tag": "dilutedeps",
+        "name": "Diluted Earnings per Share",
+        "type": "Metric",
+        "units": "USD per Share",
+        "description": "Diluted EPS is a performance metric used to gauge the quality of a company's earnings per share (EPS) if all convertible securities were exercised. Convertible securities are all outstanding convertible preferred shares, convertible debentures, stock options (primarily employee-based) and warrants."
+    },
+    {
+        "tag": "explorationexpense",
+        "name": "Exploration Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Exploration expenses are direct expenses related to determining at size and value of a companies resource reserves.  Typically a resource based company must explore their property to discover where to focus mining efforts and help investors understand the scope of reserves held by the company."
+    },
+    {
+        "tag": "extraordinaryincome",
+        "name": "Extraordinary Income / (Loss), net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An extraordinary item consists of gains or losses included on a company's income statement from events, which are unusual and infrequent in nature. Extraordinary items are usually explained further in the notes to the financial statements, and they are the result of unforeseen and atypical events. Companies show an extraordinary item separately from their operating earnings, because it is typically recorded as a one-time charge or income, and it is not expected to recur in the future."
+    },
+    {
+        "tag": "fedfundsandrepointerestexpense",
+        "name": "Federal Funds Purchased and Securities Sold Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Federal funds, often referred to as fed funds, are excess reserves that commercial banks and other financial institutions deposit at regional Federal Reserve banks; these funds can be lent, then, to other market participants with insufficient cash on hand to meet their lending and reserve needs. The loans are unsecured and are made at a relatively low interest rate, called the federal funds rate or overnight rate, as that is the period for which most such loans are made."
+    },
+    {
+        "tag": "fedfundsandrepointerestincome",
+        "name": "Federal Funds Sold and Securities Borrowed Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Federal funds, often referred to as fed funds, are excess reserves that commercial banks and other financial institutions deposit at regional Federal Reserve banks; these funds can be lent, then, to other market participants with insufficient cash on hand to meet their lending and reserve needs. The loans are unsecured and are made at a relatively low interest rate, called the federal funds rate or overnight rate, as that is the period for which most such loans are made."
+    },
+    {
+        "tag": "impairmentexpense",
+        "name": "Impairment Charge",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A specific reduction on a company's balance sheet that adjusts the value of a company's goodwill. Due to accounting rules, a company must monitor and test the value of its goodwill to determine if it is overvalued. If it is, the company must issue an impairment charge on its balance sheet, to take into account the reduced value of the goodwill."
+    },
+    {
+        "tag": "incometaxexpense",
+        "name": "Income Tax Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A tax expense is a liability owing to federal, state/provincial and municipal governments. Tax expenses are calculated by multiplying the appropriate tax rate of an individual or business by their income before taxes, after factoring in such variables as non-deductible items, tax assets and tax liabilities."
+    },
+    {
+        "tag": "investmentbankingincome",
+        "name": "Investment Banking Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Investment banking income is all revenue from the capital markets groups of financial institutions."
+    },
+    {
+        "tag": "investmentsecuritiesinterestincome",
+        "name": "Investment Securities Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Investment securities are securities that are purchased in order to be held for investment. This is in contrast to securities that are purchased by a broker-dealer or other intermediary for resale. Banks often purchase marketable securities to hold in their portfolios."
+    },
+    {
+        "tag": "loansandleaseinterestincome",
+        "name": "Loans and Leases Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A lease is a contract outlining the terms under which one party agrees to rent property owned by another party. It guarantees the lessee, the tenant, use of an asset and guarantees the lessor, the property owner or landlord, regular payments from the lessee for a specified number of months or years. Both the lessee and the lessor face consequences if they fail to uphold the terms of the contract."
+    },
+    {
+        "tag": "longtermdebtinterestexpense",
+        "name": "Long-Term Debt Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Long term debt interest expense includes all interest on long term debt."
+    },
+    {
+        "tag": "marketingexpense",
+        "name": "Marketing Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Marketing expenses are related to the companies advertisement of products offered by the financial institution."
+    },
+    {
+        "tag": "netincome",
+        "name": "Consolidated Net Income / (Loss)",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net income (NI) is a company's total earnings (or profit); net income is calculated by taking revenues and subtracting the costs of doing business such as depreciation, interest, taxes and other expenses. This number appears on a company's income statement and is an important measure of how profitable the company is over a period of time."
+    },
+    {
+        "tag": "netincomecontinuing",
+        "name": "Net Income / (Loss) Continuing Operations",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net income from continuing operations is a line item on the income statement that notes the after-tax earnings that a business has generated from its operational activities. Since one-time events and the results of discontinued operations are excluded, this measure is considered to be a prime indicator of the financial health of a firm s core activities. Continuing Operations refers to the tasks required to make a product or service and deliver it to a customer."
+    },
+    {
+        "tag": "netincomediscontinued",
+        "name": "Net Income / (Loss) Discontinued Operations",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A discontinued operation occurs when a segment or certain product line in a company's business has been sold, disposed of or abandoned and is subsequently reported on the company's income statement as income separate from continued operations. Because income from discontinued operations is listed separately on the income statement, investors are less likely to be misled as to the source of a company's profit. This is especially useful when companies merge, since parsing out which assets are being divested or folded up gives a clearer picture of how a company will make money in the future."
+    },
+    {
+        "tag": "netincometocommon",
+        "name": "Net Income / (Loss) Attributable to Common Shareholders",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Earnings available for common stockholders equals net income minus preferred dividends. Net income, or profit, equals total revenue minus total expenses. Revenue is the money you earn selling products and services. Expenses are the costs you incur in the same period, such as rent, payroll, interest and income taxes."
+    },
+    {
+        "tag": "netincometononcontrollinginterest",
+        "name": "Net Income / (Loss) Attributable to Noncontrolling Interest",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net Income to noncontrolling interests include all income allocated to the non controlling interest holders of the company."
+    },
+    {
+        "tag": "netinterestincome",
+        "name": "Net Interest Income / (Expense)",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net interest income is the difference between total interest income and total interest expense."
+    },
+    {
+        "tag": "netoccupancyequipmentexpense",
+        "name": "Net Occupancy & Equipment Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Net occupancy expense is the total amount of expenses related to the rent and maintenance of office space and all equipment to support the company."
+    },
+    {
+        "tag": "netrealizedcapitalgains",
+        "name": "Net Realized & Unrealized Capital Gains on Investments",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Capital gain is an increase in the value of a capital asset (investment or real estate) that gives it a higher worth than the purchase price. The gain is not realized until the asset is sold. A capital gain may be short-term (one year or less) or long-term (more than one year) and must be claimed on income taxes."
+    },
+    {
+        "tag": "nonoperatingincome",
+        "name": "Nonoperating Income / (Expense), net",
+        "type": "Metric",
+        "units": "USD"
+    },
+    {
+        "tag": "operatingcostofrevenue",
+        "name": "Operating Cost of Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The cost of revenue is the total cost of manufacturing and delivering a product or service. Cost of revenue information is found in a company's income statement, and is designed to represent the direct costs associated with the goods and services the company provides. Cost of revenue is different from cost of goods sold (COGS) because it includes costs outside of production, such as distribution and marketing."
+    },
+    {
+        "tag": "operatingrevenue",
+        "name": "Operating Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Operating revenue is revenue (sales) generated from a company's day-to-day business activities, which means revenue posted from selling the company s products and services. A retailer, for example, produces revenue through inventory sales, and a doctor derives revenue from consulting with patients. Operating revenue is important for a business to remain viable, because these sales are sustainable from one year to the next."
+    },
+    {
+        "tag": "otheradjustmentstoconsolidatednetincome",
+        "name": "Other Adjustments to Consolidated Net Income / (Loss)",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other adjustments to consolidated net income includes one off items below the Net income from continuing operations."
+    },
+    {
+        "tag": "otheradjustmentstonetincometocommon",
+        "name": "Other Adjustment to Net Income / (Loss) Attributable to Common Shareholders)",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other adjustments to net income to common includes any other allocations of net income to the company to other stakeholders whose claims are higher than those of the common shareholder."
+    },
+    {
+        "tag": "othercostofrevenue",
+        "name": "Other Cost of Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other cost of revenue is other costs or expenses incurred related to the sale of goods or service that are not considered part of the companies core operating activities."
+    },
+    {
+        "tag": "othergains",
+        "name": "Other Gains / (Losses), net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other gains and losses are due to various events that require recognition of income or losses but are usually one off in nature."
+    },
+    {
+        "tag": "otherincome",
+        "name": "Other Income / (Expense), net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other income / (expense) includes all other nonoperating income and expenses.  Non operating activities are generally anything outside the core operating activities of the company and may include income or loses related to financing activities or nonoperating investing activities."
+    },
+    {
+        "tag": "otherinterestexpense",
+        "name": "Other Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other interest expense includes all interest not classified in other interest expense tags."
+    },
+    {
+        "tag": "otherinterestincome",
+        "name": "Other Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other interest income includes all interest not classified in other interest income tags."
+    },
+    {
+        "tag": "othernoninterestincome",
+        "name": "Other Non-Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other Non-interest income is bank and creditor income derived primarily from fees including deposit and transaction fees, insufficient funds (NSF) fees, annual fees, monthly account service charges, inactivity fees, check and deposit slip fees, and so on. Institutions charge fees that provide non-interest income as a way of generating revenue and ensuring liquidity in the event of increased default rates. Credit card issuers also charge penalty fees, including late fees and over-the-limit fees."
+    },
+    {
+        "tag": "otheroperatingexpenses",
+        "name": "Other Operating Expenses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other operating expenses, also known as overhead expenses, is the amount which generally does not depend on sales or production quantities. These include, for example, marketing expenses, rent and utilities, office expenses, operating leases, IT (software services) and other fixed costs."
+    },
+    {
+        "tag": "otherrevenue",
+        "name": "Other Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other revenue is revenue generated from various activities other than the companies core operations."
+    },
+    {
+        "tag": "otherservicechargeincome",
+        "name": "Other Service Charges",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Includes all other service charges collected by the financial institution."
+    },
+    {
+        "tag": "otherspecialcharges",
+        "name": "Other Special Charges",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Other special charges are all other charges that are not considered impairment or restructuring, but are one-off in nature and not expected to continue forever."
+    },
+    {
+        "tag": "policyacquisitioncosts",
+        "name": "Insurance Policy Acquisition Costs",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An acquisition cost, also referred to as the cost of acquisition, is the cost that a company recognizes on its books for property or equipment after adjusting for discounts, incentives, closing costs and other necessary expenditures but before sales taxes. Additionally, an acquisition cost can describe the costs accrued by a business in relation to the efforts involved in acquiring a new customer."
+    },
+    {
+        "tag": "preferreddividends",
+        "name": "Preferred Stock Dividends Declared",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A preferred dividend is a dividend that is accrued and paid on a company's preferred shares. In the event that a company is unable to pay all dividends, claims to preferred dividends take precedence over claims to dividends that are paid on common shares. The main benefit of preferred stock is that it typically pays much higher dividend rates than common stock of the same company."
+    },
+    {
+        "tag": "premiumsearned",
+        "name": "Premiums Earned",
+        "type": "Metric",
+        "units": "USD",
+        "description": "An earned premium is the amount of total premiums collected by an insurance company over a period that have been earned based on the ratio of the time passed on the policies to their effective life. This pro-rated amount of \"paid in advance\" premiums have been earned and now belong to the insurer."
+    },
+    {
+        "tag": "propertyliabilityinsuranceclaims",
+        "name": "Property & Liability Insurance Claims",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Liability insurance is any insurance policy that protects an individual or business from the risk that they may be sued and held legally liable for something such as malpractice, injury or negligence."
+    },
+    {
+        "tag": "provisionforcreditlosses",
+        "name": "Provision for Credit Losses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Loan loss provision is an expense set aside as an allowance for uncollected loans and loan payments. This provision is used to cover a number of factors associated with potential loan losses including bad loans, customer defaults and renegotiated terms of a loan that incur lower than previously estimated payments. Loan loss provisions are an adjustment to loan loss reserves and can also be known as valuation allowances."
+    },
+    {
+        "tag": "rdexpense",
+        "name": "Research & Development Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Research and development (R&D) describes activity or expense associated with the research and development of a company's goods or services. R&D expenses are a type of operating expense and can be deducted as such on a business tax return. This type of expense is incurred in the process of finding and creating new products or services."
+    },
+    {
+        "tag": "restructuringcharge",
+        "name": "Restructuring Charge",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A restructuring charge is a one-time cost that must be paid by a company when it reorganizes. A restructuring charge might be incurred in the process of furloughing or laying off employees, closing manufacturing plants, shifting production to a new location or writing off assets. When a company restructures, it is usually experiencing significant problems and restructuring is an attempt to improve the business and recover financially."
+    },
+    {
+        "tag": "salariesandemployeebenefitsexpense",
+        "name": "Salaries and Employee Benefits",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Represents the total amount paid to employees as part of their compensation, both current and deferred."
+    },
+    {
+        "tag": "servicechargesondepositsincome",
+        "name": "Service Charges on Deposit Accounts",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A service charge is a type of fee charged to cover services related to the primary product or service being purchased. For example, a concert venue may charge a service fee in addition to the initial price of a ticket in order to cover the cost of security or for allowing electronic purchases. Another example would be a fee for using the ATM of a competing bank."
+    },
+    {
+        "tag": "sgaexpense",
+        "name": "Selling, General & Admin Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Selling, general and administrative expenses (SG&A) are reported on the income statement as the sum of all direct and indirect selling expenses and all general and administrative expenses of a company. There are many factors that go into manufacturing a product, such as a warranty, and therefore SG&A expenses are deducted to generate a net income. SG&A expenses are also monitored to ensure proper cash flow is being managed."
+    },
+    {
+        "tag": "totalcostofrevenue",
+        "name": "Total Cost of Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "There total cost of revenue are all costs and expenses related to the production and sale of a companies goods and services."
+    },
+    {
+        "tag": "totalgrossprofit",
+        "name": "Total Gross Profit",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Gross profit is a company's total revenue (equivalent to total sales) minus the cost of goods sold. Gross profit is the profit a company makes after deducting the costs associated with making and selling its products, or the costs associated with providing its services."
+    },
+    {
+        "tag": "totalinterestexpense",
+        "name": "Total Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Interest expense on the income statement represents interest accrued during the period covered by the financial statements, and not the amount of interest paid over that period. While interest expense is tax-deductible for companies, in an individual's case, it depends on his or her jurisdiction and also on the loan's purpose."
+    },
+    {
+        "tag": "totalinterestincome",
+        "name": "Total Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total interest income is the sum of all interest receive by the company during the period."
+    },
+    {
+        "tag": "totalnoninterestexpense",
+        "name": "Total Non-Interest Expense",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Noninterest expenses can include employee salaries and benefits, equipment and property leases, taxes, loan loss provisions and professional service fees. Companies will offset noninterest expenses by generating revenue through noninterest income."
+    },
+    {
+        "tag": "totalnoninterestincome",
+        "name": "Total Non-Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Non-interest income is bank and creditor income derived primarily from fees including deposit and transaction fees, insufficient funds (NSF) fees, annual fees, monthly account service charges, inactivity fees, check and deposit slip fees, and so on. Institutions charge fees that provide non-interest income as a way of generating revenue and ensuring liquidity in the event of increased default rates. Credit card issuers also charge penalty fees, including late fees and over-the-limit fees."
+    },
+    {
+        "tag": "totaloperatingexpenses",
+        "name": "Total Operating Expenses",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total operating expenses are the sum of all operating expenses and charges."
+    },
+    {
+        "tag": "totaloperatingincome",
+        "name": "Total Operating Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The total operating income represents the income generated by the operations of the company, not including non operating income/(expense) nor income taxes."
+    },
+    {
+        "tag": "totalotherincome",
+        "name": "Total Other Income / (Expense), net",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Total other income / (expense) is the sum of interest income and nonoperating income /(expense) less interest expense.  This represents the entire amount of nonoperating income / (expense) for the company."
+    },
+    {
+        "tag": "totalpretaxincome",
+        "name": "Total Pre-Tax Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "The pre-tax income is the sum of total operating income and total nonoperating income for the company, before taxes."
+    },
+    {
+        "tag": "totalrevenue",
+        "name": "Total Revenue",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Revenue is the amount of money that a company actually receives during a specific period, including discounts and deductions for returned merchandise. It is the \"top line\" or \"gross income\" figure from which costs are subtracted to determine net income."
+    },
+    {
+        "tag": "tradingaccountinterestincome",
+        "name": "Trading Account Interest Income",
+        "type": "Metric",
+        "units": "USD",
+        "description": "A trading account is similar to a traditional bank account, holding cash and securities, and is administered by an investment dealer. The account is held at a financial institution and administered by an investment dealer that the account holder uses to employ a trading strategy rather than a buy-and-hold investment strategy."
+    },
+    {
+        "tag": "trustfeeincome",
+        "name": "Trust Fees by Commissions",
+        "type": "Metric",
+        "units": "USD",
+        "description": "Trust Fee income is all revenues from the administration of trusts for clients."
+    },
+    {
+        "tag": "weightedavebasicdilutedsharesos",
+        "name": "Weighted Average Basic & Diluted Shares Outstanding",
+        "type": "Metric",
+        "units": "Shares"
+    },
+    {
+        "tag": "weightedavebasicsharesos",
+        "name": "Weighted Average Basic Shares Outstanding",
+        "type": "Metric",
+        "units": "Shares",
+        "description": "The weighted average of outstanding shares is a calculation that incorporates any changes in the amount of outstanding shares over a reporting period. It is an important number, as it is used to calculate key financial measures such as earnings per share (EPS) for the time period. The amount of shares outstanding in a company will often change due to a company issuing new shares, repurchasing and retiring existing shares, and other financial instruments such as employee options being converted into shares."
+    },
+    {
+        "tag": "weightedavedilutedsharesos",
+        "name": "Weighted Average Diluted Shares Outstanding",
+        "type": "Metric",
+        "units": "Shares",
+        "description": "The weighted average of diluted outstanding shares is a calculation that incorporates any changes in the amount of outstanding shares over a reporting period. Diluted shares outstanding includes all shares that would be created upon conversion into shares.  Convertible securities are all outstanding convertible preferred shares, convertible debentures, stock options (primarily employee-based) and warrants."
+    }
+]

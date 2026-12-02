@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Connect to Aries MCP</title>
+  </head>
+  <body>
+    <!--
+      Dev-only shell. In production the Python middleware renders an equivalent
+      shell (see internal/transport/mcp/middleware.py); this file is never built.
+    -->
+    <div id="root"></div>
+    <script type="application/json" id="page-data">
+      {
+        "error": "",
+        "clientCenterUrl": "https://app.aries.com/client-center",
+        "docsUrl": "https://finance.dev/mcp-server"
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
